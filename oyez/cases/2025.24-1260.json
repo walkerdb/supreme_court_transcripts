@@ -22,6 +22,13 @@
         1774242000
       ],
       "href": "https://api.oyez.org/case_timeline/case_timeline/55799"
+    },
+    {
+      "event": "Decided",
+      "dates": [
+        1782709200
+      ],
+      "href": "https://api.oyez.org/case_timeline/case_timeline/55876"
     }
   ],
   "lower_court": {
@@ -29,9 +36,9 @@
     "name": "United States Court of Appeals for the Fifth Circuit",
     "href": "https://api.oyez.org/taxonomy/term/10"
   },
-  "facts_of_the_case": "<p>Federal statutes designate the Tuesday after the first Monday in November as the uniform day for electing members of Congress and appointing presidential electors. While Mississippi requires voters to cast absentee ballots by this federal deadline, the state legislature amended its election code in 2020 to permit the counting of mail-in ballots received up to five business days after Election Day, provided they are postmarked by that Tuesday. This \u201cpostmark rule\u201d allows validly cast votes delayed by mail service to be included in the final tally, a practice currently utilized by approximately thirty states.</p>\n<p>In 2024, the Republican National Committee, the Mississippi Republican Party, the Libertarian Party of Mississippi, and individual voters filed suit against Mississippi Secretary of State Michael Watson and county election officials. The plaintiffs argued that the federal statutes establishing a singular \u201celection\u201d day preempt Mississippi\u2019s five-day receipt window, contending that an election is not legally concluded until officials actually receive the ballots. They sought to invalidate the state statute and enjoin officials from counting any absentee ballots received after federal Election Day.</p>\n<p>The district court granted summary judgment in favor of the state officials, ruling that the state law did not conflict with federal statutes. The U.S. Court of Appeals for the Fifth Circuit reversed, holding that federal law preempts the Mississippi statute because ballots must be both cast and received by Election Day.</p>\n\n",
-  "question": "<p>Do the federal election-day statutes preempt a state law that allows ballots that are cast by federal election day to be received by election officials after that day?</p>\n\n",
-  "conclusion": "<p>\u00a0</p>\n\n",
+  "facts_of_the_case": "<p>Federal statutes designate the Tuesday after the first Monday in November as the uniform day for electing members of Congress and appointing presidential electors. While Mississippi requires voters to cast absentee ballots by this federal deadline, the state legislature amended its election code in 2020 to permit the counting of mail-in ballots received up to five business days after Election Day, provided they are postmarked by that Tuesday. This \u201cpostmark rule\u201d allows validly cast votes delayed by mail service to be included in the final tally, a practice currently utilized by approximately thirty states.</p>\n<p>In 2024, the Republican National Committee, the Mississippi Republican Party, the Libertarian Party of Mississippi, and individual voters filed suit against Mississippi Secretary of State Michael Watson and county election officials. The plaintiffs argued that the federal statutes establishing a singular \u201celection\u201d day preempt Mississippi\u2019s five-day receipt window, contending that an election is not legally concluded until officials actually receive the ballots. They sought to invalidate the state statute and enjoin officials from counting any absentee ballots received after federal Election Day.</p>\n<p>The district court granted summary judgment in favor of the state officials, ruling that the state law did not conflict with federal statutes. The U.S. Court of Appeals for the Fifth Circuit reversed, holding that federal law preempts the Mississippi statute because ballots must be both cast and received by Election Day.</p>\n<p>\u00a0</p>\n",
+  "question": "<p>Do the federal election-day statutes preempt a state law that allows ballots that are cast by federal election day to be received by election officials after that day?</p>\n<p>\u00a0</p>\n",
+  "conclusion": "<p>Federal election-day statutes, which designate a specific Tuesday in November as the day for congressional and presidential elections, govern only when voters must cast their ballots \u2014 not when those ballots must physically arrive at election offices \u2014 and therefore do not preempt state laws allowing absentee ballots postmarked by election day to be counted if received within days afterward. Justice Amy Coney Barrett authored the 5-4 majority opinion, joined by Chief Justice John Roberts and Justices Sonia Sotomayor, Elena Kagan, and Ketanji Brown Jackson.</p>\n<p>The word \u201celection\u201d in the federal election-day statutes means the act of choosing a candidate \u2014 the electorate\u2019s expression of its preference \u2014 not the physical delivery of ballots to officials. Courts interpret statutory words according to their ordinary meaning at the time of enactment, and across nearly two centuries of relevant dictionary definitions and Supreme Court precedent, \u201celection\u201d has consistently meant the act of choosing a person to fill an office. The electorate\u2019s choice is complete when voters cast their ballots, not when officials receive them. Congress reinforced this in its most recent amendment to the Presidential election-day statute, defining \u201celection day\u201d by reference to the \u201cperiod of voting\u201d \u2014 not the period of ballot receipt \u2014 confirming that voting, not receipt, is the act the statute governs. The Constitution\u2019s design for the Electoral College points the same direction: it mandates a uniform national day for electors to give their votes but says nothing about when those votes must arrive in Washington, structurally separating the act of voting from the act of receipt.</p>\n<p>A separate federal law \u2014 the Uniformed and Overseas Citizens Absentee Voting Act (UOCAVA), which requires states to permit absentee voting by military and overseas citizens \u2014 independently confirms that ballot-receipt deadlines are a matter of state law. UOCAVA repeatedly cross-references state law to determine when ballots must be received, a framework that would be incoherent if the federal election-day statutes already imposed a nationwide receipt deadline. Historical practice from the 19th century does not override the statute\u2019s text; statutes do not freeze in place every contemporary practice on the same subject. And policy concerns about election integrity and voter confidence, while legitimate, belong to legislatures to resolve \u2014 Congress itself set a uniform voting deadline when multi-day elections sparked fraud allegations, and it can do the same for receipt deadlines if it chooses.</p>\n<p>Justice Samuel Alito dissented, joined by Justices Clarence Thomas and Neil Gorsuch, and joined in part by Justice Brett Kavanaugh, arguing that an \u201celection\u201d as understood at enactment required both the casting and official collection of ballots by election day, that two centuries of near-uniform historical practice \u2014 including every Civil War-era absentee voting scheme \u2014 demonstrated states understood federal law to demand election-day ballot receipt, and that today\u2019s decision opens Pandora\u2019s box of unanswered questions while further eroding public confidence in election integrity.</p>\n",
   "advocates": [
     {
       "advocate": {
@@ -354,13 +361,266 @@
       "identifier": "roberts13"
     }
   ],
-  "decided_by": null,
+  "decided_by": {
+    "ID": 63493,
+    "name": "Roberts Court (2022-)",
+    "href": "https://api.oyez.org/courts/roberts13",
+    "view_count": 0,
+    "members": [
+      {
+        "ID": 15086,
+        "name": "John G. Roberts, Jr.",
+        "href": "https://api.oyez.org/people/john_g_roberts_jr",
+        "view_count": 0,
+        "last_name": "Roberts",
+        "roles": [
+          {
+            "id": 2730,
+            "type": "scotus_justice",
+            "date_start": 1127970000,
+            "date_end": 0,
+            "appointing_president": "George W. Bush",
+            "role_title": "Chief Justice of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2730"
+          }
+        ],
+        "thumbnail": {
+          "id": 32683,
+          "mime": "image/png",
+          "size": 52305,
+          "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
+        },
+        "length_of_service": 7428,
+        "identifier": "john_g_roberts_jr"
+      },
+      {
+        "ID": 15100,
+        "name": "Clarence Thomas",
+        "href": "https://api.oyez.org/people/clarence_thomas",
+        "view_count": 0,
+        "last_name": "Thomas",
+        "roles": [
+          {
+            "id": 2744,
+            "type": "scotus_justice",
+            "date_start": 688194000,
+            "date_end": 0,
+            "appointing_president": "George H. W. Bush",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2744"
+          }
+        ],
+        "thumbnail": {
+          "id": 32680,
+          "mime": "image/png",
+          "size": 49064,
+          "href": "https://api.oyez.org/sites/default/files/images/people/clarence_thomas/clarence_thomas.thumb.png"
+        },
+        "length_of_service": 12518,
+        "identifier": "clarence_thomas"
+      },
+      {
+        "ID": 15068,
+        "name": "Samuel A. Alito, Jr.",
+        "href": "https://api.oyez.org/people/samuel_a_alito_jr",
+        "view_count": 0,
+        "last_name": "Alito",
+        "roles": [
+          {
+            "id": 2712,
+            "type": "scotus_justice",
+            "date_start": 1138687200,
+            "date_end": 0,
+            "appointing_president": "George W. Bush",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2712"
+          }
+        ],
+        "thumbnail": {
+          "id": 32684,
+          "mime": "image/png",
+          "size": 44799,
+          "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
+        },
+        "length_of_service": 7304,
+        "identifier": "samuel_a_alito_jr"
+      },
+      {
+        "ID": 15131,
+        "name": "Sonia Sotomayor",
+        "href": "https://api.oyez.org/people/sonia_sotomayor",
+        "view_count": 0,
+        "last_name": "Sotomayor",
+        "roles": [
+          {
+            "id": 2776,
+            "type": "scotus_justice",
+            "date_start": 1249707600,
+            "date_end": 0,
+            "appointing_president": "Barack Obama",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
+          }
+        ],
+        "thumbnail": {
+          "id": 32685,
+          "mime": "image/png",
+          "size": 50379,
+          "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
+        },
+        "length_of_service": 6019,
+        "identifier": "sonia_sotomayor"
+      },
+      {
+        "ID": 15094,
+        "name": "Elena Kagan",
+        "href": "https://api.oyez.org/people/elena_kagan",
+        "view_count": 0,
+        "last_name": "Kagan",
+        "roles": [
+          {
+            "id": 2738,
+            "type": "scotus_justice",
+            "date_start": 1281157200,
+            "date_end": 0,
+            "appointing_president": "Barack Obama",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2738"
+          }
+        ],
+        "thumbnail": {
+          "id": 32690,
+          "mime": "image/png",
+          "size": 44456,
+          "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
+        },
+        "length_of_service": 5655,
+        "identifier": "elena_kagan"
+      },
+      {
+        "ID": 62836,
+        "name": "Neil Gorsuch",
+        "href": "https://api.oyez.org/people/neil_gorsuch",
+        "view_count": 0,
+        "last_name": "Gorsuch",
+        "roles": [
+          {
+            "id": 3506,
+            "type": "scotus_justice",
+            "date_start": 1491541200,
+            "date_end": 0,
+            "appointing_president": "Donald J. Trump",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/3506"
+          }
+        ],
+        "thumbnail": {
+          "id": 79753,
+          "mime": "image/png",
+          "size": 121461,
+          "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
+        },
+        "length_of_service": 3220,
+        "identifier": "neil_gorsuch"
+      },
+      {
+        "ID": 17766,
+        "name": "Brett M. Kavanaugh",
+        "href": "https://api.oyez.org/people/brett_m_kavanaugh",
+        "view_count": 0,
+        "last_name": "Kavanaugh",
+        "roles": [
+          {
+            "id": 3507,
+            "type": "scotus_justice",
+            "date_start": 1538802000,
+            "date_end": 0,
+            "appointing_president": "Donald J. Trump",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/3507"
+          }
+        ],
+        "thumbnail": {
+          "id": 80518,
+          "mime": "image/png",
+          "size": 91566,
+          "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
+        },
+        "length_of_service": 2673,
+        "identifier": "brett_m_kavanaugh"
+      },
+      {
+        "ID": 63282,
+        "name": "Amy Coney Barrett",
+        "href": "https://api.oyez.org/people/amy_coney_barrett",
+        "view_count": 0,
+        "last_name": "Barrett",
+        "roles": [
+          {
+            "id": 3511,
+            "type": "scotus_justice",
+            "date_start": 1603774800,
+            "date_end": 0,
+            "appointing_president": "Donald J. Trump",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/3511"
+          }
+        ],
+        "thumbnail": {
+          "id": 81207,
+          "mime": "image/png",
+          "size": 47722,
+          "href": "https://api.oyez.org/sites/default/files/filefield_paths/barret-thumb.png"
+        },
+        "length_of_service": 1921,
+        "identifier": "amy_coney_barrett"
+      },
+      {
+        "ID": 33869,
+        "name": "Ketanji Brown Jackson",
+        "href": "https://api.oyez.org/people/ketanji_brown_jackson",
+        "view_count": 0,
+        "last_name": "Jackson",
+        "roles": [
+          {
+            "id": 3520,
+            "type": "scotus_justice",
+            "date_start": 1656565200,
+            "date_end": 0,
+            "appointing_president": null,
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/3520"
+          }
+        ],
+        "thumbnail": {
+          "id": 82011,
+          "mime": "image/png",
+          "size": 58056,
+          "href": "https://api.oyez.org/sites/default/files/filefield_paths/thumbnail_ketanji_brown_jackson.png"
+        },
+        "length_of_service": 1310,
+        "identifier": "ketanji_brown_jackson"
+      }
+    ],
+    "court_start": 1656565200,
+    "images": null,
+    "identifier": "roberts13"
+  },
   "term": "2025",
   "location": null,
   "opinion_announcement": null,
-  "description": "A case in which the Court will decide whether the federal election-day statutes, 2 U.S.C. \u00a7 7, 2 U.S.C. \u00a7 1, and 3 U.S.C. \u00a7 1, preempt a state law that allows ballots that are cast by federal election day to be received by election officials after that day.",
+  "description": "A case in which the Court held that federal election-day statutes, which set the date on which voters must cast their ballots, do not require ballots to physically arrive at election offices by that date and therefore do not preempt state laws that count absentee ballots postmarked by election day but received afterward.",
   "written_opinion": null,
   "related_cases": null,
-  "justia_url": "https://supreme.justia.com/cases/federal/us/2025/24-1260/",
+  "justia_url": "https://supreme.justia.com/cases/federal/us/609/24-1260/",
   "argument2_url": null
 }

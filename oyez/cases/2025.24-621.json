@@ -22,6 +22,13 @@
         1765260000
       ],
       "href": "https://api.oyez.org/case_timeline/case_timeline/55750"
+    },
+    {
+      "event": "Decided",
+      "dates": [
+        1782795600
+      ],
+      "href": "https://api.oyez.org/case_timeline/case_timeline/55873"
     }
   ],
   "lower_court": {
@@ -31,7 +38,7 @@
   },
   "facts_of_the_case": "<p>In 2022, two Republican party committees\u2014the National Republican Senatorial Committee and the National Republican Congressional Committee\u2014along with then-Senator J.D. Vance and then-Representative Steve Chabot, sued the Federal Election Commission (FEC). The Republican committees asserted that the Federal Election Campaign Act of 1971 (FECA) unconstitutionally restricts their ability to coordinate campaign advertising with their own candidates. This coordination allows the party and its candidates to unify their political message and spend money more efficiently. For example, in the 2021-2022 election cycle, the senatorial committee spent about $15.5 million and the congressional committee spent about $8.3 million on such coordinated expenditures, which primarily fund political advertising.</p>\n<p>The plaintiffs argue that developments since a 2001 Supreme Court decision, FEC v. Colorado Republican Federal Campaign Committee (Colorado II), which upheld these same limits, have rendered that decision obsolete. Specifically, they point to changes in campaign finance law, the rise of \u201cSuper PACs,\u201d and shifts in the Supreme Court\u2019s First Amendment jurisprudence as reasons the restrictions no longer pass constitutional muster.</p>\n<p>The plaintiffs filed their lawsuit in the U.S. District Court for the Southern District of Ohio. As required by FECA for constitutional challenges, the district court certified the legal question to the U.S. Court of Appeals for the Sixth Circuit sitting en banc. The Sixth Circuit concluded that the FECA\u2019s limits on coordinated campaign expenditures do not violate the First Amendment and denied both the facial and as-applied challenges brought by the plaintiffs.</p>\n",
   "question": "<p>Do FECA limits on coordinated party expenditures in 52 U.S.C. \u00a7 30116 violate the First Amendment, either on their face or as applied to party spending in connection with \u201cparty coordinated communications\u201d?</p>\n",
-  "conclusion": null,
+  "conclusion": "<p>FECA\u2019s limits on how much political parties can spend on campaign activities in coordination with their candidates violate the First Amendment. Justice Brett Kavanaugh authored the 6-3 majority opinion, joined by Chief Justice John Roberts and Justices Clarence Thomas, Samuel Alito, Neil Gorsuch, and Amy Coney Barrett.</p>\n<p>The First Amendment\u2019s protection of free speech applies with full force to political campaigns, and restricting how much money a party can spend on political communication directly restricts the speech itself. The only legitimate government interest that justifies restricting campaign finance is preventing quid pro quo corruption \u2014 a direct exchange of money for an official act \u2014 or its appearance. Three of the four justifications offered for the coordinated-expenditure limits fail at the outset: reducing overall campaign spending is a flatly impermissible goal under the First Amendment; preventing a political party from influencing its own candidates defies the inherently aligned nature of their relationship; and preventing \u201cundue influence\u201d by large donors \u2014 a rationale the 2001 Colorado II decision relied upon \u2014 current First Amendment doctrine rejects as insufficient, because ingratiation and access are features of democracy, not corruption. That leaves only the anti-circumvention rationale: the concern that donors could evade direct-contribution limits by routing large sums to a party that then spends the money on a specific candidate\u2019s behalf.</p>\n<p>That anti-circumvention concern, while a valid government interest, cannot survive \u201cclosely drawn\u201d scrutiny \u2014 the rigorous constitutional standard requiring campaign finance restrictions to be necessary, narrowly tailored, and not disproportionate to their asserted goal. Three existing safeguards already address the circumvention risk without restricting party speech: (1) base contribution limits cap direct donations to candidates; (2) earmarking rules treat any contribution to a party that a donor directs toward a specific candidate as a direct contribution to that candidate, subject to the candidate contribution cap; and (3) modern disclosure requirements, strengthened by internet technology, expose large contributions and coordinated expenditures to public scrutiny. Adding a fourth restriction is disproportionate to the government\u2019s interest. The experience of states that give parties free rein on coordinated spending \u2014 with no resulting evidence of quid pro quo corruption \u2014 confirms that the federal concern is too speculative to justify suppressing core political speech. Because Colorado II applied a deferential standard of review that later decisions repudiated, its reasoning no longer reflects current constitutional law, and it stands overruled.</p>\n<p>Justice Elena Kagan dissented, joined by Justices Sonia Sotomayor and Ketanji Brown Jackson, arguing that the coordinated-expenditure caps are necessary to prevent circumvention of contribution limits because donors can legally route hundreds of thousands of dollars to a candidate through joint fundraising committees without technically earmarking the funds, making earmarking rules and disclosure requirements wholly insufficient substitutes for the caps.</p>\n",
   "advocates": [
     {
       "advocate": {
@@ -144,7 +151,7 @@
             "size": 52305,
             "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
           },
-          "length_of_service": 6119,
+          "length_of_service": 7428,
           "identifier": "john_g_roberts_jr"
         },
         {
@@ -171,7 +178,7 @@
             "size": 49064,
             "href": "https://api.oyez.org/sites/default/files/images/people/clarence_thomas/clarence_thomas.thumb.png"
           },
-          "length_of_service": 11156,
+          "length_of_service": 12518,
           "identifier": "clarence_thomas"
         },
         {
@@ -198,7 +205,7 @@
             "size": 44799,
             "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
           },
-          "length_of_service": 5908,
+          "length_of_service": 7304,
           "identifier": "samuel_a_alito_jr"
         },
         {
@@ -225,7 +232,7 @@
             "size": 50379,
             "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
           },
-          "length_of_service": 4710,
+          "length_of_service": 6019,
           "identifier": "sonia_sotomayor"
         },
         {
@@ -252,7 +259,7 @@
             "size": 44456,
             "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
           },
-          "length_of_service": 4259,
+          "length_of_service": 5655,
           "identifier": "elena_kagan"
         },
         {
@@ -279,7 +286,7 @@
             "size": 121461,
             "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
           },
-          "length_of_service": 1824,
+          "length_of_service": 3220,
           "identifier": "neil_gorsuch"
         },
         {
@@ -306,7 +313,7 @@
             "size": 91566,
             "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
           },
-          "length_of_service": 1277,
+          "length_of_service": 2673,
           "identifier": "brett_m_kavanaugh"
         },
         {
@@ -333,7 +340,7 @@
             "size": 47722,
             "href": "https://api.oyez.org/sites/default/files/filefield_paths/barret-thumb.png"
           },
-          "length_of_service": 525,
+          "length_of_service": 1921,
           "identifier": "amy_coney_barrett"
         },
         {
@@ -360,7 +367,7 @@
             "size": 58056,
             "href": "https://api.oyez.org/sites/default/files/filefield_paths/thumbnail_ketanji_brown_jackson.png"
           },
-          "length_of_service": 683,
+          "length_of_service": 1310,
           "identifier": "ketanji_brown_jackson"
         }
       ],
@@ -369,13 +376,266 @@
       "identifier": "roberts13"
     }
   ],
-  "decided_by": null,
+  "decided_by": {
+    "ID": 63493,
+    "name": "Roberts Court (2022-)",
+    "href": "https://api.oyez.org/courts/roberts13",
+    "view_count": 0,
+    "members": [
+      {
+        "ID": 15086,
+        "name": "John G. Roberts, Jr.",
+        "href": "https://api.oyez.org/people/john_g_roberts_jr",
+        "view_count": 0,
+        "last_name": "Roberts",
+        "roles": [
+          {
+            "id": 2730,
+            "type": "scotus_justice",
+            "date_start": 1127970000,
+            "date_end": 0,
+            "appointing_president": "George W. Bush",
+            "role_title": "Chief Justice of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2730"
+          }
+        ],
+        "thumbnail": {
+          "id": 32683,
+          "mime": "image/png",
+          "size": 52305,
+          "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
+        },
+        "length_of_service": 7428,
+        "identifier": "john_g_roberts_jr"
+      },
+      {
+        "ID": 15100,
+        "name": "Clarence Thomas",
+        "href": "https://api.oyez.org/people/clarence_thomas",
+        "view_count": 0,
+        "last_name": "Thomas",
+        "roles": [
+          {
+            "id": 2744,
+            "type": "scotus_justice",
+            "date_start": 688194000,
+            "date_end": 0,
+            "appointing_president": "George H. W. Bush",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2744"
+          }
+        ],
+        "thumbnail": {
+          "id": 32680,
+          "mime": "image/png",
+          "size": 49064,
+          "href": "https://api.oyez.org/sites/default/files/images/people/clarence_thomas/clarence_thomas.thumb.png"
+        },
+        "length_of_service": 12518,
+        "identifier": "clarence_thomas"
+      },
+      {
+        "ID": 15068,
+        "name": "Samuel A. Alito, Jr.",
+        "href": "https://api.oyez.org/people/samuel_a_alito_jr",
+        "view_count": 0,
+        "last_name": "Alito",
+        "roles": [
+          {
+            "id": 2712,
+            "type": "scotus_justice",
+            "date_start": 1138687200,
+            "date_end": 0,
+            "appointing_president": "George W. Bush",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2712"
+          }
+        ],
+        "thumbnail": {
+          "id": 32684,
+          "mime": "image/png",
+          "size": 44799,
+          "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
+        },
+        "length_of_service": 7304,
+        "identifier": "samuel_a_alito_jr"
+      },
+      {
+        "ID": 15131,
+        "name": "Sonia Sotomayor",
+        "href": "https://api.oyez.org/people/sonia_sotomayor",
+        "view_count": 0,
+        "last_name": "Sotomayor",
+        "roles": [
+          {
+            "id": 2776,
+            "type": "scotus_justice",
+            "date_start": 1249707600,
+            "date_end": 0,
+            "appointing_president": "Barack Obama",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
+          }
+        ],
+        "thumbnail": {
+          "id": 32685,
+          "mime": "image/png",
+          "size": 50379,
+          "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
+        },
+        "length_of_service": 6019,
+        "identifier": "sonia_sotomayor"
+      },
+      {
+        "ID": 15094,
+        "name": "Elena Kagan",
+        "href": "https://api.oyez.org/people/elena_kagan",
+        "view_count": 0,
+        "last_name": "Kagan",
+        "roles": [
+          {
+            "id": 2738,
+            "type": "scotus_justice",
+            "date_start": 1281157200,
+            "date_end": 0,
+            "appointing_president": "Barack Obama",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2738"
+          }
+        ],
+        "thumbnail": {
+          "id": 32690,
+          "mime": "image/png",
+          "size": 44456,
+          "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
+        },
+        "length_of_service": 5655,
+        "identifier": "elena_kagan"
+      },
+      {
+        "ID": 62836,
+        "name": "Neil Gorsuch",
+        "href": "https://api.oyez.org/people/neil_gorsuch",
+        "view_count": 0,
+        "last_name": "Gorsuch",
+        "roles": [
+          {
+            "id": 3506,
+            "type": "scotus_justice",
+            "date_start": 1491541200,
+            "date_end": 0,
+            "appointing_president": "Donald J. Trump",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/3506"
+          }
+        ],
+        "thumbnail": {
+          "id": 79753,
+          "mime": "image/png",
+          "size": 121461,
+          "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
+        },
+        "length_of_service": 3220,
+        "identifier": "neil_gorsuch"
+      },
+      {
+        "ID": 17766,
+        "name": "Brett M. Kavanaugh",
+        "href": "https://api.oyez.org/people/brett_m_kavanaugh",
+        "view_count": 0,
+        "last_name": "Kavanaugh",
+        "roles": [
+          {
+            "id": 3507,
+            "type": "scotus_justice",
+            "date_start": 1538802000,
+            "date_end": 0,
+            "appointing_president": "Donald J. Trump",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/3507"
+          }
+        ],
+        "thumbnail": {
+          "id": 80518,
+          "mime": "image/png",
+          "size": 91566,
+          "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
+        },
+        "length_of_service": 2673,
+        "identifier": "brett_m_kavanaugh"
+      },
+      {
+        "ID": 63282,
+        "name": "Amy Coney Barrett",
+        "href": "https://api.oyez.org/people/amy_coney_barrett",
+        "view_count": 0,
+        "last_name": "Barrett",
+        "roles": [
+          {
+            "id": 3511,
+            "type": "scotus_justice",
+            "date_start": 1603774800,
+            "date_end": 0,
+            "appointing_president": "Donald J. Trump",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/3511"
+          }
+        ],
+        "thumbnail": {
+          "id": 81207,
+          "mime": "image/png",
+          "size": 47722,
+          "href": "https://api.oyez.org/sites/default/files/filefield_paths/barret-thumb.png"
+        },
+        "length_of_service": 1921,
+        "identifier": "amy_coney_barrett"
+      },
+      {
+        "ID": 33869,
+        "name": "Ketanji Brown Jackson",
+        "href": "https://api.oyez.org/people/ketanji_brown_jackson",
+        "view_count": 0,
+        "last_name": "Jackson",
+        "roles": [
+          {
+            "id": 3520,
+            "type": "scotus_justice",
+            "date_start": 1656565200,
+            "date_end": 0,
+            "appointing_president": null,
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/3520"
+          }
+        ],
+        "thumbnail": {
+          "id": 82011,
+          "mime": "image/png",
+          "size": 58056,
+          "href": "https://api.oyez.org/sites/default/files/filefield_paths/thumbnail_ketanji_brown_jackson.png"
+        },
+        "length_of_service": 1310,
+        "identifier": "ketanji_brown_jackson"
+      }
+    ],
+    "court_start": 1656565200,
+    "images": null,
+    "identifier": "roberts13"
+  },
   "term": "2025",
   "location": null,
   "opinion_announcement": null,
-  "description": "A case in which the Court will decide whether limits on coordinated party expenditures in 52 U.S.C. \u00a7 30116 violate the First Amendment, either on their face or as applied to party spending in connection with \u201cparty coordinated communications.\u201d",
+  "description": "A case in which the Court held that limits on coordinated party expenditures in 52 U.S.C. \u00a7 30116 violate the First Amendment.",
   "written_opinion": null,
   "related_cases": null,
-  "justia_url": "https://supreme.justia.com/cases/federal/us/2025/24-621/",
+  "justia_url": "https://supreme.justia.com/cases/federal/us/609/24-621/",
   "argument2_url": null
 }
