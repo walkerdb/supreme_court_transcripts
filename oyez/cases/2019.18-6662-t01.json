@@ -1,12 +1,24 @@
 {
-  "id": 24968,
+  "id": 25185,
   "title": "Oral Argument - January 21, 2020",
   "media_file": [
     {
-      "id": 80857,
+      "id": 81163,
       "mime": "audio/mpeg",
-      "size": 14603011,
-      "href": "https://api.oyez.org/sites/default/files/case_data/2019/18-6662/18-6662_20200121-argument.delivery.mp3"
+      "size": 14598750,
+      "href": "https://s3.amazonaws.com/oyez.case-media.mp3/case_data/2019/18-6662/18-6662_20200121-argument.delivery.mp3"
+    },
+    {
+      "id": 81729,
+      "mime": "audio/ogg",
+      "size": 35259713,
+      "href": "https://s3.amazonaws.com/oyez.case-media.ogg/case_data/2019/18-6662/18-6662_20200121-argument.ogg"
+    },
+    {
+      "id": 81730,
+      "mime": "application/x-mpegURL",
+      "size": 63395,
+      "href": "https://s3.amazonaws.com/oyez.case-media.hls/case_data/2019/18-6662/18-6662_20200121-argument.m3u8"
     }
   ],
   "transcript": {
@@ -21,14 +33,14 @@
         "turns": [
           {
             "start": 0.235,
-            "stop": 12.34500005,
+            "stop": 12.31,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 101,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -48,13 +60,13 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
               {
                 "start": 0.235,
-                "stop": 12.34500005,
+                "stop": 12.31,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "We'll hear argument first this morning in Case 18-6662, Shular versus United States. Mr. Summa."
@@ -62,7 +74,7 @@
             ]
           },
           {
-            "start": 12.34500005,
+            "start": 12.31,
             "stop": 196.405,
             "byte_start": 0,
             "byte_stop": 0,
@@ -79,7 +91,7 @@
             },
             "text_blocks": [
               {
-                "start": 12.34500005,
+                "start": 12.31,
                 "stop": 34.085,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -87,13 +99,13 @@
               },
               {
                 "start": 34.085,
-                "stop": 39.305,
+                "stop": 39.32,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Today, Florida is the only state lacking a guilty knowledge element."
               },
               {
-                "start": 39.305,
+                "start": 39.32,
                 "stop": 81.6,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -101,13 +113,13 @@
               },
               {
                 "start": 81.6,
-                "stop": 86.685,
+                "stop": 86.68,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Congress used the same terms and even in the same order as the federal statute."
               },
               {
-                "start": 86.685,
+                "start": 86.68,
                 "stop": 93.7,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -129,13 +141,13 @@
               },
               {
                 "start": 149.98,
-                "stop": 183.515,
+                "stop": 183.535,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Here we have a phrase \"manufacturing, distribution, possession with intent to manufacture or distribute a controlled substance.\" This phrase incorporates well-known drug trafficking crimes under the federal code. And virtually identical language is used to describe the -- the -- the drug trafficking crime -- crimes under the Uniform Controlled Substances Act. In 1986, Congress knew that every state had adopted the Uniform Act to a substantial degree."
               },
               {
-                "start": 183.515,
+                "start": 183.535,
                 "stop": 196.405,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -152,7 +164,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -172,7 +184,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -187,7 +199,7 @@
           },
           {
             "start": 230.78,
-            "stop": 259.535,
+            "stop": 259.495,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -211,7 +223,7 @@
               },
               {
                 "start": 235.89,
-                "stop": 259.535,
+                "stop": 259.495,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "However, even -- in Florida, even if a defendant were to raise that affirmative defense, a verdict of guilty would never, under any circumstance, incorporate a specific finding that the defendant had guilty knowledge because the Florida law also places upon the defendant a burden of production of evidence."
@@ -219,57 +231,8 @@
             ]
           },
           {
-            "start": 259.535,
-            "stop": 260.3,
-            "byte_start": 0,
-            "byte_stop": 0,
-            "speaker": {
-              "ID": 15068,
-              "name": "Samuel A. Alito, Jr.",
-              "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
-              "last_name": "Alito",
-              "roles": [
-                {
-                  "id": 2712,
-                  "type": "scotus_justice",
-                  "date_start": 1138687200,
-                  "date_end": 0,
-                  "appointing_president": "George W. Bush",
-                  "role_title": "Associate Justice of the Supreme Court of the United States",
-                  "institution_name": "Supreme Court of the United States",
-                  "href": "https://api.oyez.org/preson_role/scotus_justice/2712"
-                }
-              ],
-              "thumbnail": {
-                "id": 32684,
-                "mime": "image/png",
-                "size": 44799,
-                "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
-              },
-              "length_of_service": 4311,
-              "identifier": "samuel_a_alito_jr"
-            },
-            "text_blocks": [
-              {
-                "start": 259.535,
-                "stop": 259.98,
-                "byte_start": 0,
-                "byte_stop": 0,
-                "text": "Right."
-              },
-              {
-                "start": 259.98,
-                "stop": 260.3,
-                "byte_start": 0,
-                "byte_stop": 0,
-                "text": "But if --"
-              }
-            ]
-          },
-          {
-            "start": 260.3,
-            "stop": 260.42,
+            "start": 259.495,
+            "stop": 259.69,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -285,8 +248,8 @@
             },
             "text_blocks": [
               {
-                "start": 260.3,
-                "stop": 260.42,
+                "start": 259.495,
+                "stop": 259.69,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "And --"
@@ -294,7 +257,7 @@
             ]
           },
           {
-            "start": 260.42,
+            "start": 259.69,
             "stop": 270.95,
             "byte_start": 0,
             "byte_stop": 0,
@@ -302,7 +265,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -322,22 +285,29 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
               {
-                "start": 260.42,
+                "start": 259.69,
+                "stop": 259.98,
+                "byte_start": 0,
+                "byte_stop": 0,
+                "text": "Right."
+              },
+              {
+                "start": 259.98,
                 "stop": 270.95,
                 "byte_start": 0,
                 "byte_stop": 0,
-                "text": "-- if the affirmative defense is raised, then the situation is the same as it is under federal law? It has to be proven beyond a reasonable doubt?"
+                "text": "But if -- if the affirmative defense is raised, then the situation is the same as it is under federal law? It has to be proven beyond a reasonable doubt?"
               }
             ]
           },
           {
             "start": 270.95,
-            "stop": 280.03,
+            "stop": 280.01,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -354,7 +324,7 @@
             "text_blocks": [
               {
                 "start": 270.95,
-                "stop": 280.03,
+                "stop": 280.01,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "That is a reasonable assumption, but the Florida Supreme Court has never actually ruled which party has the burden of -- ultimate burden of proof."
@@ -362,7 +332,7 @@
             ]
           },
           {
-            "start": 280.03,
+            "start": 280.01,
             "stop": 286.905,
             "byte_start": 0,
             "byte_stop": 0,
@@ -370,14 +340,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 179,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -390,12 +360,12 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
               {
-                "start": 280.03,
+                "start": 280.01,
                 "stop": 286.905,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -452,7 +422,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -472,7 +442,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -525,13 +495,13 @@
             "text_blocks": [
               {
                 "start": 327.8,
-                "stop": 336.47,
+                "stop": 336.59,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Yes, but the -- the Florida decisions are clear that the intent of doing the act is -- they do not consider that a mens rea."
               },
               {
-                "start": 336.47,
+                "start": 336.59,
                 "stop": 348.29,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -548,14 +518,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 179,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -568,7 +538,7 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
@@ -600,13 +570,13 @@
             "text_blocks": [
               {
                 "start": 368.08000005,
-                "stop": 371.49,
+                "stop": 371.495,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "No, Your Honor."
               },
               {
-                "start": 371.49,
+                "start": 371.495,
                 "stop": 385.295,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -623,14 +593,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 179,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -643,7 +613,7 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
@@ -658,7 +628,7 @@
           },
           {
             "start": 395.96,
-            "stop": 397.275,
+            "stop": 397.08,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -675,7 +645,7 @@
             "text_blocks": [
               {
                 "start": 395.96,
-                "stop": 397.275,
+                "stop": 397.08,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "That's correct, Your Honor."
@@ -683,7 +653,7 @@
             ]
           },
           {
-            "start": 397.275,
+            "start": 397.08,
             "stop": 399.6,
             "byte_start": 0,
             "byte_stop": 0,
@@ -691,14 +661,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 179,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -711,12 +681,12 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
               {
-                "start": 397.275,
+                "start": 397.08,
                 "stop": 399.6,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -733,7 +703,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -741,7 +711,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -753,7 +723,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -768,21 +738,21 @@
           },
           {
             "start": 400.61,
-            "stop": 431.845,
+            "stop": 431.84,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 179,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -795,13 +765,13 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
               {
                 "start": 400.61,
-                "stop": 431.845,
+                "stop": 431.84,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "-- odd -- odd about this case -- you -- you're claiming the interest of uniformity is served by your approach, and yet in every other state, someone who did exactly what this defendant did would not escape from -- under ACCA, so he gets to avoid ACCA, although he is similarly situated to people in every other state who couldn't."
@@ -809,7 +779,7 @@
             ]
           },
           {
-            "start": 431.845,
+            "start": 431.84,
             "stop": 458.63,
             "byte_start": 0,
             "byte_stop": 0,
@@ -826,14 +796,14 @@
             },
             "text_blocks": [
               {
-                "start": 431.845,
-                "stop": 441.21,
+                "start": 431.84,
+                "stop": 441.205,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Your Honor, it depends on how you define the term \"conduct.\" When I think of conduct, I think of criminal conduct."
               },
               {
-                "start": 441.21,
+                "start": 441.205,
                 "stop": 458.63,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -850,14 +820,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 179,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -870,7 +840,7 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
@@ -885,7 +855,7 @@
           },
           {
             "start": 470.15499995,
-            "stop": 488.065,
+            "stop": 488.07,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -909,7 +879,7 @@
               },
               {
                 "start": 480.475,
-                "stop": 488.065,
+                "stop": 488.07,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "So the -- the -- the defendants in Georgia and Florida are not similarly situated and not convicted of the same conduct."
@@ -917,7 +887,7 @@
             ]
           },
           {
-            "start": 488.065,
+            "start": 488.07,
             "stop": 495.02,
             "byte_start": 0,
             "byte_stop": 0,
@@ -925,7 +895,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -945,12 +915,12 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
               {
-                "start": 488.065,
+                "start": 488.07,
                 "stop": 495.02,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -993,7 +963,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -1013,7 +983,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -1075,14 +1045,14 @@
           },
           {
             "start": 520.84,
-            "stop": 537.47,
+            "stop": 537.465,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -1102,7 +1072,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -1115,7 +1085,7 @@
               },
               {
                 "start": 529.86,
-                "stop": 537.47,
+                "stop": 537.465,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "So here we have somebody who has, what, six prior convictions of either distribution or possession with intent to distribute?"
@@ -1123,7 +1093,7 @@
             ]
           },
           {
-            "start": 537.47,
+            "start": 537.465,
             "stop": 538.84,
             "byte_start": 0,
             "byte_stop": 0,
@@ -1140,11 +1110,11 @@
             },
             "text_blocks": [
               {
-                "start": 537.47,
+                "start": 537.465,
                 "stop": 538.84,
                 "byte_start": 0,
                 "byte_stop": 0,
-                "text": "Yes, sir -- yes, Your Honor."
+                "text": "Yes, Your -- yes, Your Honor."
               }
             ]
           },
@@ -1157,7 +1127,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -1177,7 +1147,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -1232,7 +1202,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -1252,7 +1222,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -1267,7 +1237,7 @@
           },
           {
             "start": 558.61,
-            "stop": 599.315,
+            "stop": 599.31,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -1291,7 +1261,7 @@
               },
               {
                 "start": 569.36,
-                "stop": 599.315,
+                "stop": 599.31,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "I'm trying to convince the Court that, as a matter of law, he was not found to have acted with guilty knowledge. And the Court cannot presume, however commonsense it may be, to assume that he acted with guilty knowledge, because the question whether a defendant acts with guilty knowledge is a question of fact and that has to be determined in a Florida court. And it cannot be determined by a federal sentencing judge in a collateral sentencing proceeding."
@@ -1299,7 +1269,7 @@
             ]
           },
           {
-            "start": 599.315,
+            "start": 599.31,
             "stop": 621.665,
             "byte_start": 0,
             "byte_stop": 0,
@@ -1307,7 +1277,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -1315,7 +1285,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -1327,19 +1297,19 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
               {
-                "start": 599.315,
-                "stop": 619.97,
+                "start": 599.31,
+                "stop": 619.91,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Mr. Summa, could you clarify two things for me? Part of what Justice Alito said, I must say, I didn't focus in on this. The affirmative defense in the Florida jury instructions, the prosecutor bears the burden of proving knowledge if the affirmative defense is raised."
               },
               {
-                "start": 619.97,
+                "start": 619.91,
                 "stop": 621.665,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -1382,7 +1352,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -1390,7 +1360,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -1402,7 +1372,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -1457,7 +1427,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -1465,7 +1435,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -1477,7 +1447,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -1546,7 +1516,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -1554,7 +1524,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -1566,7 +1536,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -1621,7 +1591,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -1629,7 +1599,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -1641,7 +1611,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -1696,7 +1666,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -1704,7 +1674,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -1716,7 +1686,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -1731,7 +1701,7 @@
           },
           {
             "start": 748.26,
-            "stop": 749.63,
+            "stop": 749.81,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -1748,7 +1718,7 @@
             "text_blocks": [
               {
                 "start": 748.26,
-                "stop": 749.63,
+                "stop": 749.81,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Yeah, they would have to prove that."
@@ -1756,7 +1726,7 @@
             ]
           },
           {
-            "start": 749.63,
+            "start": 749.81,
             "stop": 755.06,
             "byte_start": 0,
             "byte_stop": 0,
@@ -1764,7 +1734,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -1772,7 +1742,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -1784,12 +1754,12 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
               {
-                "start": 749.63,
+                "start": 749.81,
                 "stop": 750.22,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -1839,14 +1809,14 @@
           },
           {
             "start": 757.10499995,
-            "stop": 758.48,
+            "stop": 758.485,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15094,
               "name": "Elena Kagan",
               "href": "https://api.oyez.org/people/elena_kagan",
-              "view_count": 129,
+              "view_count": 0,
               "last_name": "Kagan",
               "roles": [
                 {
@@ -1866,13 +1836,13 @@
                 "size": 44456,
                 "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
               },
-              "length_of_service": 2762,
+              "length_of_service": 5655,
               "identifier": "elena_kagan"
             },
             "text_blocks": [
               {
                 "start": 757.10499995,
-                "stop": 758.48,
+                "stop": 758.485,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Mr. Summa --"
@@ -1880,15 +1850,15 @@
             ]
           },
           {
-            "start": 758.48,
-            "stop": 761.11,
+            "start": 758.485,
+            "stop": 759.485,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -1896,7 +1866,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -1908,21 +1878,21 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
               {
-                "start": 758.48,
-                "stop": 761.11,
+                "start": 758.485,
+                "stop": 759.485,
                 "byte_start": 0,
                 "byte_stop": 0,
-                "text": "The -- I'm sorry, no, thank you."
+                "text": "The -- I'm sorry."
               }
             ]
           },
           {
-            "start": 761.11,
+            "start": 759.485,
             "stop": 803.85,
             "byte_start": 0,
             "byte_stop": 0,
@@ -1930,7 +1900,7 @@
               "ID": 15094,
               "name": "Elena Kagan",
               "href": "https://api.oyez.org/people/elena_kagan",
-              "view_count": 129,
+              "view_count": 0,
               "last_name": "Kagan",
               "roles": [
                 {
@@ -1950,16 +1920,16 @@
                 "size": 44456,
                 "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
               },
-              "length_of_service": 2762,
+              "length_of_service": 5655,
               "identifier": "elena_kagan"
             },
             "text_blocks": [
               {
-                "start": 761.11,
+                "start": 759.485,
                 "stop": 803.85,
                 "byte_start": 0,
                 "byte_stop": 0,
-                "text": "Can we go back to the -- the language of the statute and -- and I'm hoping you can explain to me where exactly you see this knowing requirement coming from. As I understand the solicitor general's position, he says, yes, this is a categorical approach, but it, you know, the -- the -- the language of the statute just says \"an offense involving manufacturing, distributing, or possessing with intent.\" And the word \"knowing\" is not there. So, you know, the Florida statute, I think the solicitor general would say, is a state law that involves manufacturing, distributing, or possessing with intent. What's the problem there?"
+                "text": "No, thank you. Can we go back to the -- the language of the statute and -- and I'm hoping you can explain to me where exactly you see this knowing requirement coming from. As I understand the solicitor general's position, he says, yes, this is a categorical approach, but it, you know, the -- the -- the language of the statute just says \"an offense involving manufacturing, distributing, or possessing with intent.\" And the word \"knowing\" is not there. So, you know, the Florida statute, I think the solicitor general would say, is a state law that involves manufacturing, distributing, or possessing with intent. What's the problem there?"
               }
             ]
           },
@@ -2005,7 +1975,7 @@
               "ID": 15094,
               "name": "Elena Kagan",
               "href": "https://api.oyez.org/people/elena_kagan",
-              "view_count": 129,
+              "view_count": 0,
               "last_name": "Kagan",
               "roles": [
                 {
@@ -2025,7 +1995,7 @@
                 "size": 44456,
                 "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
               },
-              "length_of_service": 2762,
+              "length_of_service": 5655,
               "identifier": "elena_kagan"
             },
             "text_blocks": [
@@ -2073,7 +2043,7 @@
               "ID": 15094,
               "name": "Elena Kagan",
               "href": "https://api.oyez.org/people/elena_kagan",
-              "view_count": 129,
+              "view_count": 0,
               "last_name": "Kagan",
               "roles": [
                 {
@@ -2093,7 +2063,7 @@
                 "size": 44456,
                 "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
               },
-              "length_of_service": 2762,
+              "length_of_service": 5655,
               "identifier": "elena_kagan"
             },
             "text_blocks": [
@@ -2169,7 +2139,7 @@
               "ID": 62836,
               "name": "Neil Gorsuch",
               "href": "https://api.oyez.org/people/neil_gorsuch",
-              "view_count": 105,
+              "view_count": 0,
               "last_name": "Gorsuch",
               "roles": [
                 {
@@ -2189,7 +2159,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -2204,7 +2174,7 @@
           },
           {
             "start": 913.03,
-            "stop": 913.88,
+            "stop": 913.885,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -2221,7 +2191,7 @@
             "text_blocks": [
               {
                 "start": 913.03,
-                "stop": 913.88,
+                "stop": 913.885,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "-- the Rosillo rule."
@@ -2229,7 +2199,7 @@
             ]
           },
           {
-            "start": 913.88,
+            "start": 913.885,
             "stop": 952.645,
             "byte_start": 0,
             "byte_stop": 0,
@@ -2237,7 +2207,7 @@
               "ID": 62836,
               "name": "Neil Gorsuch",
               "href": "https://api.oyez.org/people/neil_gorsuch",
-              "view_count": 105,
+              "view_count": 0,
               "last_name": "Gorsuch",
               "roles": [
                 {
@@ -2257,12 +2227,12 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
               {
-                "start": 913.88,
+                "start": 913.885,
                 "stop": 944.835,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -2319,7 +2289,7 @@
               "ID": 62836,
               "name": "Neil Gorsuch",
               "href": "https://api.oyez.org/people/neil_gorsuch",
-              "view_count": 105,
+              "view_count": 0,
               "last_name": "Gorsuch",
               "roles": [
                 {
@@ -2339,7 +2309,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -2380,14 +2350,14 @@
           },
           {
             "start": 1027.58,
-            "stop": 1058.715,
+            "stop": 1058.72,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 62836,
               "name": "Neil Gorsuch",
               "href": "https://api.oyez.org/people/neil_gorsuch",
-              "view_count": 105,
+              "view_count": 0,
               "last_name": "Gorsuch",
               "roles": [
                 {
@@ -2407,13 +2377,13 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
               {
                 "start": 1027.58,
-                "stop": 1058.715,
+                "stop": 1058.72,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Let me try it one more time. I think the solicitor general would say that he has to show either a state law involving manufacturing or distribution or a crime involving possession with the intent to do those other things, manufacturing, distribution, whether or not they actually complete the manufacturing or distribution. So those two clauses would do independent work, and the first one, notably, doesn't contain any mens rea while the second one does."
@@ -2421,7 +2391,7 @@
             ]
           },
           {
-            "start": 1058.715,
+            "start": 1058.72,
             "stop": 1089.095,
             "byte_start": 0,
             "byte_stop": 0,
@@ -2438,7 +2408,7 @@
             },
             "text_blocks": [
               {
-                "start": 1058.715,
+                "start": 1058.72,
                 "stop": 1089.095,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -2455,7 +2425,7 @@
               "ID": 17766,
               "name": "Brett M. Kavanaugh",
               "href": "https://api.oyez.org/people/brett_m_kavanaugh",
-              "view_count": 93,
+              "view_count": 0,
               "last_name": "Kavanaugh",
               "roles": [
                 {
@@ -2475,7 +2445,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -2530,7 +2500,7 @@
               "ID": 17766,
               "name": "Brett M. Kavanaugh",
               "href": "https://api.oyez.org/people/brett_m_kavanaugh",
-              "view_count": 93,
+              "view_count": 0,
               "last_name": "Kavanaugh",
               "roles": [
                 {
@@ -2550,7 +2520,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -2603,13 +2573,13 @@
               },
               {
                 "start": 1194.27,
-                "stop": 1206.84,
+                "stop": 1206.835,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "It captures persons such as a truck driver who is hired to deliver a -- drive a shipment from point A to point B, and so the truck driver knows nothing about what is in the shipment."
               },
               {
-                "start": 1206.84,
+                "start": 1206.835,
                 "stop": 1210.04,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -2626,14 +2596,14 @@
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -2646,7 +2616,7 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
@@ -2668,7 +2638,7 @@
               "ID": 17766,
               "name": "Brett M. Kavanaugh",
               "href": "https://api.oyez.org/people/brett_m_kavanaugh",
-              "view_count": 93,
+              "view_count": 0,
               "last_name": "Kavanaugh",
               "roles": [
                 {
@@ -2688,7 +2658,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -2736,14 +2706,14 @@
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -2756,7 +2726,7 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
@@ -2790,13 +2760,13 @@
               },
               {
                 "start": 1237.555,
-                "stop": 1250.805,
+                "stop": 1250.8,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "But go look further down the statute. One of the things that comes under violent felony, it says \"is burglary.\" So they have a conviction for something, and if it is burglary."
               },
               {
-                "start": 1250.805,
+                "start": 1250.8,
                 "stop": 1254.345,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -2853,14 +2823,14 @@
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -2873,7 +2843,7 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
@@ -2921,14 +2891,14 @@
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -2941,7 +2911,7 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
@@ -2956,7 +2926,7 @@
           },
           {
             "start": 1337.685,
-            "stop": 1338.815,
+            "stop": 1339.2,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -2973,7 +2943,7 @@
             "text_blocks": [
               {
                 "start": 1337.685,
-                "stop": 1338.815,
+                "stop": 1339.2,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Yes, Your Honor."
@@ -2981,22 +2951,22 @@
             ]
           },
           {
-            "start": 1338.815,
-            "stop": 1340.16,
+            "start": 1339.2,
+            "stop": 1340.5,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -3009,13 +2979,13 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
               {
-                "start": 1338.815,
-                "stop": 1340.16,
+                "start": 1339.2,
+                "stop": 1340.5,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "That's what I --"
@@ -3023,8 +2993,8 @@
             ]
           },
           {
-            "start": 1340.16,
-            "stop": 1414.08,
+            "start": 1340.5,
+            "stop": 1414.09,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -3040,7 +3010,7 @@
             },
             "text_blocks": [
               {
-                "start": 1340.16,
+                "start": 1340.5,
                 "stop": 1373.83,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -3055,7 +3025,7 @@
               },
               {
                 "start": 1397.61,
-                "stop": 1414.08,
+                "stop": 1414.09,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "That same interest in fake -- the uniformity of sentencing for the same conduct throughout the states weighs in favor of construing -- excuse me -- construing the state provisions similar to the federal provisions."
@@ -3063,15 +3033,15 @@
             ]
           },
           {
-            "start": 1414.08,
-            "stop": 1454.68,
+            "start": 1414.09,
+            "stop": 1454.675,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 17766,
               "name": "Brett M. Kavanaugh",
               "href": "https://api.oyez.org/people/brett_m_kavanaugh",
-              "view_count": 93,
+              "view_count": 0,
               "last_name": "Kavanaugh",
               "roles": [
                 {
@@ -3091,20 +3061,20 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
               {
-                "start": 1414.08,
-                "stop": 1429.135,
+                "start": 1414.09,
+                "stop": 1429.325,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "And in your truck example, again, I think if you're in Florida court, that's a great argument, construe this narrowly, don't construe it broadly, this is unfair, this is a due process kind of problem, a Morissette kind of problem."
               },
               {
-                "start": 1429.135,
-                "stop": 1454.68,
+                "start": 1429.325,
+                "stop": 1454.675,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "But once you have the conviction and you have two other convictions, you have three convictions, then you know, if you read federal law, I shouldn't possess firearms or I'm going to be subject to a severe mandatory minimum. Aren't you on -- I guess the point is aren't you on fair notice when you have those convictions, even if you think those convictions are unfair, that you shouldn't possess firearms?"
@@ -3112,8 +3082,8 @@
             ]
           },
           {
-            "start": 1454.68,
-            "stop": 1522.615,
+            "start": 1454.675,
+            "stop": 1522.585,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -3129,7 +3099,7 @@
             },
             "text_blocks": [
               {
-                "start": 1454.68,
+                "start": 1454.675,
                 "stop": 1465.24,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -3151,7 +3121,7 @@
               },
               {
                 "start": 1498.15,
-                "stop": 1522.615,
+                "stop": 1522.585,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "And, three, it says that the length of the sentences must satisfy Congress's demand to be more than ten years -- punishable by more than ten years. So the overall symmetry between the federal and the state offenses affords very little, almost none, I would say, discretion to idiosyncratic rules of state law."
@@ -3159,7 +3129,7 @@
             ]
           },
           {
-            "start": 1522.615,
+            "start": 1522.585,
             "stop": 1523.4,
             "byte_start": 0,
             "byte_stop": 0,
@@ -3167,7 +3137,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 101,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -3187,12 +3157,12 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
               {
-                "start": 1522.615,
+                "start": 1522.585,
                 "stop": 1523.4,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -3235,7 +3205,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 101,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -3255,7 +3225,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -3272,7 +3242,7 @@
       },
       {
         "start": 1532.5,
-        "stop": 3316.105,
+        "stop": 3316.1,
         "byte_start": 0,
         "byte_stop": 0,
         "turns": [
@@ -3302,13 +3272,13 @@
               },
               {
                 "start": 1544.77,
-                "stop": 1565.725,
+                "stop": 1565.72,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "But unlike another nearby ACCA provision, clause (B)(ii), which uses \"is,\" clause (A)(ii) does not call for the generic analogue inquiry that Petitioner advocates. That follows from the statutory text. Specifically, the use of the word \"involving\" followed by a series of everyday action words, not legal terms of art that denote complete crimes."
               },
               {
-                "start": 1565.725,
+                "start": 1565.72,
                 "stop": 1594.23,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -3330,13 +3300,13 @@
               },
               {
                 "start": 1620.685,
-                "stop": 1634.965,
+                "stop": 1634.96,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Did the state offense involve one of these activities and, for possession, a specified intent? And did it carry a maximum sentence of at least ten years? And that mirrors the federal provision in (A)(i). Under that straight-forward approach, Petitioner's convictions clearly qualify."
               },
               {
-                "start": 1634.965,
+                "start": 1634.96,
                 "stop": 1658.65,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -3346,21 +3316,21 @@
           },
           {
             "start": 1658.65,
-            "stop": 1667.28,
+            "stop": 1667.275,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 179,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -3373,13 +3343,13 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
               {
                 "start": 1658.65,
-                "stop": 1667.28,
+                "stop": 1667.275,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "We're told that, under Florida law, you could have a pretty low level offense, we just heard that, and -- and have a 15-year maximum."
@@ -3387,8 +3357,8 @@
             ]
           },
           {
-            "start": 1667.28,
-            "stop": 1692.5,
+            "start": 1667.275,
+            "stop": 1692.505,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -3404,8 +3374,8 @@
             },
             "text_blocks": [
               {
-                "start": 1667.28,
-                "stop": 1692.5,
+                "start": 1667.275,
+                "stop": 1692.505,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "So it's true that there are substantial sentences, although as the colloquy pointed out and we explained in our brief, under Florida law knowledge of illicit -- of the illicit nature or lack of such knowledge is an affirmative defense. So for an element that's not specified in the statute -- in the federal statute at all, it seems particularly unlikely that Congress meant the burden of -- or the allocation of the burden of proof on that element to drive the -- the ACCA analysis."
@@ -3413,7 +3383,7 @@
             ]
           },
           {
-            "start": 1692.5,
+            "start": 1692.505,
             "stop": 1692.85,
             "byte_start": 0,
             "byte_stop": 0,
@@ -3421,7 +3391,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -3441,12 +3411,12 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
               {
-                "start": 1692.5,
+                "start": 1692.505,
                 "stop": 1692.85,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -3463,14 +3433,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 179,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -3483,7 +3453,7 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
@@ -3538,7 +3508,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -3558,7 +3528,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -3627,7 +3597,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -3647,7 +3617,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -3662,7 +3632,7 @@
           },
           {
             "start": 1829.65,
-            "stop": 1943.57,
+            "stop": 1943.575,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -3693,13 +3663,13 @@
               },
               {
                 "start": 1858.945,
-                "stop": 1870.01,
+                "stop": 1870.02,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "And the ordinary meaning of those words does not pick up knowledge that the thing you're making or selling is illegal. Now, I think his argument really rests on this idea that these are somehow terms of art or were in 1986."
               },
               {
-                "start": 1870.01,
+                "start": 1870.02,
                 "stop": 1872.61,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -3742,14 +3712,14 @@
               },
               {
                 "start": 1925.46,
-                "stop": 1938.33,
+                "stop": 1938.32,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Although a number, roughly three-fifths, used the terms that follow the federal act, a number used a variety of different verbs to pick up conduct in addition to these or in replacement of these, like giveaway, transport, peddle, offer, traffic, negotiate and barter."
               },
               {
-                "start": 1938.33,
-                "stop": 1943.57,
+                "start": 1938.32,
+                "stop": 1943.575,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "And the list goes on. The point is states were not using these as terms of art when they were using different terms."
@@ -3757,15 +3727,15 @@
             ]
           },
           {
-            "start": 1943.57,
-            "stop": 1999.81,
+            "start": 1943.575,
+            "stop": 1999.65,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -3773,7 +3743,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -3785,12 +3755,12 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
               {
-                "start": 1943.57,
+                "start": 1943.575,
                 "stop": 1957.235,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -3812,7 +3782,7 @@
               },
               {
                 "start": 1972.79,
-                "stop": 1999.81,
+                "stop": 1999.65,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "It has to be an intentional force. Similarly, it seems nonsensical to think that manufacturing -- what are the words of the California statute -- manufacturing or delivering or possessing with intent to sell, manufacture, or deliver, can't have some knowledge requirement because it ends with \"a controlled substance.\" So --"
@@ -3820,8 +3790,8 @@
             ]
           },
           {
-            "start": 1999.81,
-            "stop": 2000.01,
+            "start": 1999.65,
+            "stop": 1999.8,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -3837,8 +3807,8 @@
             },
             "text_blocks": [
               {
-                "start": 1999.81,
-                "stop": 2000.01,
+                "start": 1999.65,
+                "stop": 1999.8,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "So --"
@@ -3846,7 +3816,7 @@
             ]
           },
           {
-            "start": 2000.01,
+            "start": 1999.8,
             "stop": 2007.71,
             "byte_start": 0,
             "byte_stop": 0,
@@ -3854,7 +3824,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -3862,7 +3832,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -3874,12 +3844,12 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
               {
-                "start": 2000.01,
+                "start": 1999.8,
                 "stop": 2007.71,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -3920,13 +3890,13 @@
               },
               {
                 "start": 2011.84,
-                "stop": 2013.7,
+                "stop": 2013.71,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "So it wouldn't be implicated here."
               },
               {
-                "start": 2013.7,
+                "start": 2013.71,
                 "stop": 2025.96,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -3950,7 +3920,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -3958,7 +3928,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -3970,7 +3940,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -4032,14 +4002,14 @@
           },
           {
             "start": 2095.81,
-            "stop": 2095.94,
+            "stop": 2095.93,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 17766,
               "name": "Brett M. Kavanaugh",
               "href": "https://api.oyez.org/people/brett_m_kavanaugh",
-              "view_count": 93,
+              "view_count": 0,
               "last_name": "Kavanaugh",
               "roles": [
                 {
@@ -4059,13 +4029,13 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
               {
                 "start": 2095.81,
-                "stop": 2095.94,
+                "stop": 2095.93,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "If we --"
@@ -4073,7 +4043,7 @@
             ]
           },
           {
-            "start": 2095.94,
+            "start": 2095.93,
             "stop": 2096.86,
             "byte_start": 0,
             "byte_stop": 0,
@@ -4090,7 +4060,7 @@
             },
             "text_blocks": [
               {
-                "start": 2095.94,
+                "start": 2095.93,
                 "stop": 2096.86,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -4107,7 +4077,7 @@
               "ID": 17766,
               "name": "Brett M. Kavanaugh",
               "href": "https://api.oyez.org/people/brett_m_kavanaugh",
-              "view_count": 93,
+              "view_count": 0,
               "last_name": "Kavanaugh",
               "roles": [
                 {
@@ -4127,7 +4097,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -4142,7 +4112,7 @@
           },
           {
             "start": 2119.35,
-            "stop": 2125.48,
+            "stop": 2125.5,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -4166,7 +4136,7 @@
               },
               {
                 "start": 2123.3,
-                "stop": 2125.48,
+                "stop": 2125.5,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Exactly how that would apply across the different elements --"
@@ -4174,7 +4144,7 @@
             ]
           },
           {
-            "start": 2125.48,
+            "start": 2125.5,
             "stop": 2135.235,
             "byte_start": 0,
             "byte_stop": 0,
@@ -4182,7 +4152,7 @@
               "ID": 17766,
               "name": "Brett M. Kavanaugh",
               "href": "https://api.oyez.org/people/brett_m_kavanaugh",
-              "view_count": 93,
+              "view_count": 0,
               "last_name": "Kavanaugh",
               "roles": [
                 {
@@ -4202,12 +4172,12 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
               {
-                "start": 2125.48,
+                "start": 2125.5,
                 "stop": 2135.235,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -4264,7 +4234,7 @@
               "ID": 17766,
               "name": "Brett M. Kavanaugh",
               "href": "https://api.oyez.org/people/brett_m_kavanaugh",
-              "view_count": 93,
+              "view_count": 0,
               "last_name": "Kavanaugh",
               "roles": [
                 {
@@ -4284,7 +4254,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -4293,7 +4263,7 @@
                 "stop": 2213.065,
                 "byte_start": 0,
                 "byte_stop": 0,
-                "text": "But as Justice Ginsburg said, and counsel said, the penalty might not be that much of a filter, given the severe penalties attached to certain seemingly low-level offenses. And you -- can you respond to that again?"
+                "text": "But as Justice Ginsburg said, and the counsel said, the penalty might not be that much of a filter, given the severe penalties attached to certain seemingly low-level offenses. And you -- can you respond to that again?"
               }
             ]
           },
@@ -4353,7 +4323,7 @@
               "ID": 17766,
               "name": "Brett M. Kavanaugh",
               "href": "https://api.oyez.org/people/brett_m_kavanaugh",
-              "view_count": 93,
+              "view_count": 0,
               "last_name": "Kavanaugh",
               "roles": [
                 {
@@ -4373,7 +4343,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -4421,7 +4391,7 @@
               "ID": 17766,
               "name": "Brett M. Kavanaugh",
               "href": "https://api.oyez.org/people/brett_m_kavanaugh",
-              "view_count": 93,
+              "view_count": 0,
               "last_name": "Kavanaugh",
               "roles": [
                 {
@@ -4441,7 +4411,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -4487,13 +4457,13 @@
               },
               {
                 "start": 2233.78,
-                "stop": 2257.695,
+                "stop": 2257.705,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "We're not aware of any other state that imposes this kind of penalty for this -- for this category of offense where it's an affirmative defense that you don't have knowledge, rather than an -- an affirmative element. And I think the point is Congress, looking across the landscape of law, of state laws in 1986, wouldn't have viewed this in a recidivist statute as being a serious problem. I think the concern that Congress had in 1986 was, look, there are a variety of state laws that involve drug trafficking."
               },
               {
-                "start": 2257.695,
+                "start": 2257.705,
                 "stop": 2289.62,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -4510,7 +4480,7 @@
               "ID": 62836,
               "name": "Neil Gorsuch",
               "href": "https://api.oyez.org/people/neil_gorsuch",
-              "view_count": 105,
+              "view_count": 0,
               "last_name": "Gorsuch",
               "roles": [
                 {
@@ -4530,7 +4500,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -4578,7 +4548,7 @@
               "ID": 62836,
               "name": "Neil Gorsuch",
               "href": "https://api.oyez.org/people/neil_gorsuch",
-              "view_count": 105,
+              "view_count": 0,
               "last_name": "Gorsuch",
               "roles": [
                 {
@@ -4598,7 +4568,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -4618,13 +4588,13 @@
               },
               {
                 "start": 2304.84,
-                "stop": 2314.085,
+                "stop": 2314.095,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "I'd be -- I'd be curious to know the government's position on that, Number 1. And, Number 2, related to what Justice Sotomayor was asking you, forget about Florida law for a moment."
               },
               {
-                "start": 2314.085,
+                "start": 2314.095,
                 "stop": 2345.86,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -4658,13 +4628,13 @@
             "text_blocks": [
               {
                 "start": 2347.7,
-                "stop": 2349.22,
+                "stop": 2349.215,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "So if I can take them in order."
               },
               {
-                "start": 2349.22,
+                "start": 2349.215,
                 "stop": 2373.7,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -4681,21 +4651,21 @@
           },
           {
             "start": 2378.09,
-            "stop": 2410.54,
+            "stop": 2410.535,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -4708,28 +4678,28 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
               {
                 "start": 2378.09,
-                "stop": 2399.56,
+                "stop": 2399.06499995,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "How do you draw -- how do you draw the line he's referring to? I mean, suppose the state legalizes marijuana but it has a criminal provision which says anyone who sells marijuana at a price that is higher than X, you see, is committing a -- or lower than Y, is committing a serious offense, et cetera."
               },
               {
-                "start": 2399.56,
-                "stop": 2410.54,
+                "start": 2399.06499995,
+                "stop": 2410.535,
                 "byte_start": 0,
                 "byte_stop": 0,
-                "text": "Okay? Now, is it picking up like economic control statutes if their -- if their -- you know, if they -- criminalized like the antitrust laws or something?"
+                "text": "Okay? Now, is it picking up like economic control statutes if they're -- if they're -- you know, if they -- criminalized like the antitrust laws or something?"
               }
             ]
           },
           {
-            "start": 2410.54,
+            "start": 2410.535,
             "stop": 2412.15,
             "byte_start": 0,
             "byte_stop": 0,
@@ -4746,7 +4716,7 @@
             },
             "text_blocks": [
               {
-                "start": 2410.54,
+                "start": 2410.535,
                 "stop": 2412.15,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -4756,21 +4726,21 @@
           },
           {
             "start": 2412.15,
-            "stop": 2413.555,
+            "stop": 2413.545,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -4783,13 +4753,13 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
               {
                 "start": 2412.15,
-                "stop": 2413.555,
+                "stop": 2413.545,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "It involves it, I mean."
@@ -4797,8 +4767,8 @@
             ]
           },
           {
-            "start": 2413.555,
-            "stop": 2421.78,
+            "start": 2413.545,
+            "stop": 2421.84,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -4814,7 +4784,7 @@
             },
             "text_blocks": [
               {
-                "start": 2413.555,
+                "start": 2413.545,
                 "stop": 2417.59,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -4822,7 +4792,7 @@
               },
               {
                 "start": 2417.59,
-                "stop": 2421.78,
+                "stop": 2421.84,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "So unless the statute that you're describing were divisible into a drug sale --"
@@ -4830,22 +4800,22 @@
             ]
           },
           {
-            "start": 2421.78,
-            "stop": 2422.2,
+            "start": 2421.84,
+            "stop": 2423.42,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -4858,13 +4828,13 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
               {
-                "start": 2421.78,
-                "stop": 2422.2,
+                "start": 2421.84,
+                "stop": 2423.42,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Yeah, it is."
@@ -4872,8 +4842,8 @@
             ]
           },
           {
-            "start": 2422.2,
-            "stop": 2422.45,
+            "start": 2423.42,
+            "stop": 2423.84,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -4889,8 +4859,8 @@
             },
             "text_blocks": [
               {
-                "start": 2422.2,
-                "stop": 2422.45,
+                "start": 2423.42,
+                "stop": 2423.84,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Right --"
@@ -4898,7 +4868,7 @@
             ]
           },
           {
-            "start": 2422.45,
+            "start": 2423.84,
             "stop": 2424.78,
             "byte_start": 0,
             "byte_stop": 0,
@@ -4906,14 +4876,14 @@
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -4926,12 +4896,12 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
               {
-                "start": 2422.45,
+                "start": 2423.84,
                 "stop": 2424.78,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -4974,14 +4944,14 @@
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -4994,7 +4964,7 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
@@ -5042,14 +5012,14 @@
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -5062,7 +5032,7 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
@@ -5110,14 +5080,14 @@
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -5130,7 +5100,7 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
@@ -5185,14 +5155,14 @@
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -5205,7 +5175,7 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
@@ -5267,14 +5237,14 @@
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -5287,7 +5257,7 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
@@ -5335,14 +5305,14 @@
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -5355,7 +5325,7 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
@@ -5377,7 +5347,7 @@
           },
           {
             "start": 2494.79,
-            "stop": 2506.85,
+            "stop": 2507.1,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -5394,7 +5364,7 @@
             "text_blocks": [
               {
                 "start": 2494.79,
-                "stop": 2506.85,
+                "stop": 2507.1,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "So a few -- a few points. A state crime for possession with intent to distribute would be picked up under the plain language of the statute, and the fact states might or might not require additional elements doesn't change the meaning of the words or what Congress was trying to capture."
@@ -5402,22 +5372,22 @@
             ]
           },
           {
-            "start": 2506.85,
-            "stop": 2538.125,
+            "start": 2507.1,
+            "stop": 2538.13,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -5430,19 +5400,19 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
               {
-                "start": 2506.85,
-                "stop": 2507.12,
+                "start": 2507.1,
+                "stop": 2507.24,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "No, no."
               },
               {
-                "start": 2507.12,
+                "start": 2507.24,
                 "stop": 2508.09,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -5450,7 +5420,7 @@
               },
               {
                 "start": 2508.09,
-                "stop": 2538.125,
+                "stop": 2538.13,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "What I'm trying to do is to go back to the question I think Justice Gorsuch was asking and say once we get in a definition of the word \"involved,\" which is broader than the elements of the state traditional crime which every state has but one, we've opened the door to all kinds of things such as economic crimes, which do involve but don't seem to be what Congress is interested in."
@@ -5458,7 +5428,7 @@
             ]
           },
           {
-            "start": 2538.125,
+            "start": 2538.13,
             "stop": 2602.88,
             "byte_start": 0,
             "byte_stop": 0,
@@ -5475,14 +5445,14 @@
             },
             "text_blocks": [
               {
-                "start": 2538.125,
-                "stop": 2540.425,
+                "start": 2538.13,
+                "stop": 2540.41,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "So if I can take on \"involves\" directly."
               },
               {
-                "start": 2540.425,
+                "start": 2540.41,
                 "stop": 2546.845,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -5525,13 +5495,13 @@
               },
               {
                 "start": 2584.465,
-                "stop": 2587.875,
+                "stop": 2587.87,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "He agrees, at reply brief page 7, with our interpretation of it."
               },
               {
-                "start": 2587.875,
+                "start": 2587.87,
                 "stop": 2602.88,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -5548,7 +5518,7 @@
               "ID": 62836,
               "name": "Neil Gorsuch",
               "href": "https://api.oyez.org/people/neil_gorsuch",
-              "view_count": 105,
+              "view_count": 0,
               "last_name": "Gorsuch",
               "roles": [
                 {
@@ -5568,7 +5538,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -5581,13 +5551,13 @@
               },
               {
                 "start": 2607.1,
-                "stop": 2665.62,
+                "stop": 2665.615,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "I think we're trying to address one that's tricky for you. And -- and -- and that is if \"involves\" is as capacious as you suggest, state law, the draconian penalties for anybody who unwittingly provides substances that are used in the manufacture of drugs or the delivery of illicit drugs with no mens rea, just because we hate drug crimes and recidivists and, you know, those sorts of policy considerations, how far out does \"involved\" go? You know, somebody who finances people who deliver drugs unwittingly, thought they were investing in a -- a legitimate business, but it turns out that they're mules for -- for -- for a drug manufacturer? How -- I mean, you -- this thing could trace out quite dramatically at either end of -- of the spectrum before and after the actual crime."
               },
               {
-                "start": 2665.62,
+                "start": 2665.615,
                 "stop": 2666.63,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -5637,7 +5607,7 @@
               "ID": 62836,
               "name": "Neil Gorsuch",
               "href": "https://api.oyez.org/people/neil_gorsuch",
-              "view_count": 105,
+              "view_count": 0,
               "last_name": "Gorsuch",
               "roles": [
                 {
@@ -5657,7 +5627,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -5717,13 +5687,13 @@
             "text_blocks": [
               {
                 "start": 2695.635,
-                "stop": 2705.725,
+                "stop": 2705.715,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "So I think the -- the answer under -- under the existing law is that if the state has imposed a ten-year or more sentence and the defendant has three or more convictions under that statute, yes, it can be an ACCA predicate."
               },
               {
-                "start": 2705.725,
+                "start": 2705.715,
                 "stop": 2713.53,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -5733,21 +5703,21 @@
           },
           {
             "start": 2713.53,
-            "stop": 2746.67,
+            "stop": 2746.675,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -5760,19 +5730,19 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
               {
                 "start": 2713.53,
-                "stop": 2717.705,
+                "stop": 2717.71,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Well, I -- well, any person -- who knows what California will pass as a law."
               },
               {
-                "start": 2717.705,
+                "start": 2717.71,
                 "stop": 2719.53,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -5787,7 +5757,7 @@
               },
               {
                 "start": 2731.43,
-                "stop": 2746.67,
+                "stop": 2746.675,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Now, they could, and that's -- that's a kind of far-out example. And what we're trying to do is, since you've challenged everyone here to use their imaginations, the -- the -- is to -- is to suggest, well, he's saying the safer thing --"
@@ -5795,7 +5765,7 @@
             ]
           },
           {
-            "start": 2746.67,
+            "start": 2746.675,
             "stop": 2747.48,
             "byte_start": 0,
             "byte_stop": 0,
@@ -5812,7 +5782,7 @@
             },
             "text_blocks": [
               {
-                "start": 2746.67,
+                "start": 2746.675,
                 "stop": 2747.48,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -5829,14 +5799,14 @@
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -5849,7 +5819,7 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
@@ -5897,21 +5867,21 @@
           },
           {
             "start": 2769.68,
-            "stop": 2771.22,
+            "stop": 2771.215,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15139,
               "name": "Stephen G. Breyer",
               "href": "https://api.oyez.org/people/stephen_g_breyer",
-              "view_count": 94,
+              "view_count": 0,
               "last_name": "Breyer",
               "roles": [
                 {
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -5924,13 +5894,13 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
               {
                 "start": 2769.68,
-                "stop": 2771.22,
+                "stop": 2771.215,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Ours is on the first part."
@@ -5938,7 +5908,7 @@
             ]
           },
           {
-            "start": 2771.22,
+            "start": 2771.215,
             "stop": 2803.735,
             "byte_start": 0,
             "byte_stop": 0,
@@ -5946,7 +5916,7 @@
               "ID": 62836,
               "name": "Neil Gorsuch",
               "href": "https://api.oyez.org/people/neil_gorsuch",
-              "view_count": 105,
+              "view_count": 0,
               "last_name": "Gorsuch",
               "roles": [
                 {
@@ -5966,12 +5936,12 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
               {
-                "start": 2771.22,
+                "start": 2771.215,
                 "stop": 2803.735,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -5981,7 +5951,7 @@
           },
           {
             "start": 2803.735,
-            "stop": 2812.14,
+            "stop": 2812.05,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -6005,7 +5975,7 @@
               },
               {
                 "start": 2811.04,
-                "stop": 2812.14,
+                "stop": 2812.05,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "That will depend on the state --"
@@ -6013,7 +5983,7 @@
             ]
           },
           {
-            "start": 2812.14,
+            "start": 2812.05,
             "stop": 2813.95,
             "byte_start": 0,
             "byte_stop": 0,
@@ -6021,7 +5991,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -6041,12 +6011,12 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
               {
-                "start": 2812.14,
+                "start": 2812.05,
                 "stop": 2813.95,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -6103,7 +6073,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -6111,7 +6081,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -6123,7 +6093,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -6199,14 +6169,14 @@
           },
           {
             "start": 2876.76,
-            "stop": 2888.41,
+            "stop": 2888.405,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -6214,7 +6184,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -6226,7 +6196,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -6239,7 +6209,7 @@
               },
               {
                 "start": 2877.855,
-                "stop": 2888.41,
+                "stop": 2888.405,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Because the Fourth basically said what -- \"involves\" has to involve possession with intent to distribute."
@@ -6247,7 +6217,7 @@
             ]
           },
           {
-            "start": 2888.41,
+            "start": 2888.405,
             "stop": 2889.04,
             "byte_start": 0,
             "byte_stop": 0,
@@ -6264,7 +6234,7 @@
             },
             "text_blocks": [
               {
-                "start": 2888.41,
+                "start": 2888.405,
                 "stop": 2888.86,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -6288,7 +6258,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -6296,7 +6266,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -6308,19 +6278,19 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
               {
                 "start": 2889.04,
-                "stop": 2896.065,
+                "stop": 2896.055,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "And you can't read a presumption into an intent with -- with that. So -- but you are."
               },
               {
-                "start": 2896.065,
+                "start": 2896.055,
                 "stop": 2906.705,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -6363,7 +6333,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -6371,7 +6341,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -6383,7 +6353,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -6429,13 +6399,13 @@
               },
               {
                 "start": 2933.67,
-                "stop": 2944.785,
+                "stop": 2944.79,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "We do think that the Congress intended there to be some delta to pick up statutes that reach slightly beyond an element of possession or -- sorry, an element of manufacturing and distributing, to other crimes like solicitation and financing."
               },
               {
-                "start": 2944.785,
+                "start": 2944.79,
                 "stop": 2945.69,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -6452,7 +6422,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -6460,7 +6430,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -6472,7 +6442,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -6534,7 +6504,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -6554,7 +6524,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -6602,7 +6572,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -6622,7 +6592,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -6670,14 +6640,14 @@
           },
           {
             "start": 3025.86,
-            "stop": 3050.765,
+            "stop": 3050.76,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -6697,13 +6667,13 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
               {
                 "start": 3025.86,
-                "stop": 3050.765,
+                "stop": 3050.76,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "And so that's a separate question of when you can -- when you can infer from the quantity of drugs that there was an intent to distribute. You could have a state, if you want to hypothesize, draconian state law that says if you intend to distribute one gram, that is -- that is a felony punishable by 50 years in jail. That would raise potentially other questions, but has nothing to do with the issue here."
@@ -6711,7 +6681,7 @@
             ]
           },
           {
-            "start": 3050.765,
+            "start": 3050.76,
             "stop": 3057.05,
             "byte_start": 0,
             "byte_stop": 0,
@@ -6728,7 +6698,7 @@
             },
             "text_blocks": [
               {
-                "start": 3050.765,
+                "start": 3050.76,
                 "stop": 3051.95,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -6752,7 +6722,7 @@
               "ID": 17766,
               "name": "Brett M. Kavanaugh",
               "href": "https://api.oyez.org/people/brett_m_kavanaugh",
-              "view_count": 93,
+              "view_count": 0,
               "last_name": "Kavanaugh",
               "roles": [
                 {
@@ -6772,7 +6742,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -6794,7 +6764,7 @@
           },
           {
             "start": 3070.9,
-            "stop": 3090.2,
+            "stop": 3090.21,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -6811,7 +6781,7 @@
             "text_blocks": [
               {
                 "start": 3070.9,
-                "stop": 3090.2,
+                "stop": 3090.21,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "So you will still have the question of what particular crimes necessarily entail distribution, manufacture, or possession with intent to distribute, but that litigation and that kind of uncertainty is dwarfed by the litigation that Petitioner's theory is presenting, which would require you not just to figure out what that specific thing means but the elements of the complete offense or of each of these three offenses in 1986."
@@ -6819,7 +6789,7 @@
             ]
           },
           {
-            "start": 3090.2,
+            "start": 3090.21,
             "stop": 3090.925,
             "byte_start": 0,
             "byte_stop": 0,
@@ -6827,7 +6797,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 101,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -6847,12 +6817,12 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
               {
-                "start": 3090.2,
+                "start": 3090.21,
                 "stop": 3090.925,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -6869,7 +6839,7 @@
               "ID": 17766,
               "name": "Brett M. Kavanaugh",
               "href": "https://api.oyez.org/people/brett_m_kavanaugh",
-              "view_count": 93,
+              "view_count": 0,
               "last_name": "Kavanaugh",
               "roles": [
                 {
@@ -6889,7 +6859,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -6904,14 +6874,14 @@
           },
           {
             "start": 3092.34,
-            "stop": 3111.2,
+            "stop": 3110.88,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 101,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -6931,13 +6901,13 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
               {
                 "start": 3092.34,
-                "stop": 3111.2,
+                "stop": 3110.88,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "I was just going to say you emphasize in your brief the difficulty of -- I -- I -- I'll just quote -- \"attempting to synthesize generic versions of these offenses from the motley raw material of state and federal laws.\" Your office will keep that in mind the next time you urge us to adopt a generic approach? (Laughter.)"
@@ -6945,8 +6915,8 @@
             ]
           },
           {
-            "start": 3111.2,
-            "stop": 3134.52,
+            "start": 3110.88,
+            "stop": 3134.61,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -6962,8 +6932,8 @@
             },
             "text_blocks": [
               {
-                "start": 3111.2,
-                "stop": 3134.52,
+                "start": 3110.88,
+                "stop": 3134.61,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "I think there's a -- there's a material difference between state drug trafficking laws in 1986, and I think Petitioner acknowledges, and the offenses that Congress recognized were sufficiently well defined in 1986 that it could refer to them by name and understand that -- and courts would understand what Congress was referring to, particularly the offenses that previously had already been defined in the ACCA before the 1986 amendments, like burglary and robbery, which is no longer --"
@@ -6971,15 +6941,15 @@
             ]
           },
           {
-            "start": 3134.52,
-            "stop": 3134.59,
+            "start": 3134.61,
+            "stop": 3134.67,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 62836,
               "name": "Neil Gorsuch",
               "href": "https://api.oyez.org/people/neil_gorsuch",
-              "view_count": 105,
+              "view_count": 0,
               "last_name": "Gorsuch",
               "roles": [
                 {
@@ -6999,13 +6969,13 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
               {
-                "start": 3134.52,
-                "stop": 3134.59,
+                "start": 3134.61,
+                "stop": 3134.67,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "I -- I --"
@@ -7013,8 +6983,8 @@
             ]
           },
           {
-            "start": 3134.59,
-            "stop": 3134.83,
+            "start": 3134.67,
+            "stop": 3134.91,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -7030,8 +7000,8 @@
             },
             "text_blocks": [
               {
-                "start": 3134.59,
-                "stop": 3134.83,
+                "start": 3134.67,
+                "stop": 3134.91,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "-- defined."
@@ -7039,7 +7009,7 @@
             ]
           },
           {
-            "start": 3134.83,
+            "start": 3134.91,
             "stop": 3152.885,
             "byte_start": 0,
             "byte_stop": 0,
@@ -7047,7 +7017,7 @@
               "ID": 62836,
               "name": "Neil Gorsuch",
               "href": "https://api.oyez.org/people/neil_gorsuch",
-              "view_count": 105,
+              "view_count": 0,
               "last_name": "Gorsuch",
               "roles": [
                 {
@@ -7067,12 +7037,12 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
               {
-                "start": 3134.83,
+                "start": 3134.91,
                 "stop": 3152.885,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -7106,13 +7076,13 @@
               },
               {
                 "start": 3163.305,
-                "stop": 3167.835,
+                "stop": 3167.825,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "The same as you did in Waseem, look at use of force, that connotes a certain amount of volitional conduct."
               },
               {
-                "start": 3167.835,
+                "start": 3167.825,
                 "stop": 3169.93,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -7129,7 +7099,7 @@
               "ID": 62836,
               "name": "Neil Gorsuch",
               "href": "https://api.oyez.org/people/neil_gorsuch",
-              "view_count": 105,
+              "view_count": 0,
               "last_name": "Gorsuch",
               "roles": [
                 {
@@ -7149,7 +7119,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -7204,14 +7174,14 @@
           },
           {
             "start": 3193.37,
-            "stop": 3219.93,
+            "stop": 3219.925,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -7219,7 +7189,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -7231,7 +7201,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -7244,7 +7214,7 @@
               },
               {
                 "start": 3202.63,
-                "stop": 3219.93,
+                "stop": 3219.925,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "And I don't actually know why it's -- why there would have been a fear of what other states were doing since most of them were adopting the uniform definition of manufacturing, sale, and production -- and distribution."
@@ -7252,8 +7222,8 @@
             ]
           },
           {
-            "start": 3219.93,
-            "stop": 3221.78,
+            "start": 3219.925,
+            "stop": 3221.79499995,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -7269,8 +7239,8 @@
             },
             "text_blocks": [
               {
-                "start": 3219.93,
-                "stop": 3221.78,
+                "start": 3219.925,
+                "stop": 3221.79499995,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "So --"
@@ -7278,7 +7248,7 @@
             ]
           },
           {
-            "start": 3221.78,
+            "start": 3221.79499995,
             "stop": 3229.98,
             "byte_start": 0,
             "byte_stop": 0,
@@ -7286,7 +7256,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -7294,7 +7264,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -7306,12 +7276,12 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
               {
-                "start": 3221.78,
+                "start": 3221.79499995,
                 "stop": 3229.98,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -7354,14 +7324,14 @@
           },
           {
             "start": 3249.28,
-            "stop": 3253.22500005,
+            "stop": 3253.21500005,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -7369,7 +7339,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -7381,13 +7351,13 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
               {
                 "start": 3249.28,
-                "stop": 3253.22500005,
+                "stop": 3253.21500005,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "But right now, 49 other states include it."
@@ -7395,8 +7365,8 @@
             ]
           },
           {
-            "start": 3253.22500005,
-            "stop": 3259.02,
+            "start": 3253.21500005,
+            "stop": 3259.14,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -7412,8 +7382,8 @@
             },
             "text_blocks": [
               {
-                "start": 3253.22500005,
-                "stop": 3259.02,
+                "start": 3253.21500005,
+                "stop": 3259.14,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "We're not aware of any other state besides Florida that has emphatically rejected this -- this knowledge requirement as Florida has done."
@@ -7421,7 +7391,7 @@
             ]
           },
           {
-            "start": 3259.02,
+            "start": 3259.14,
             "stop": 3261.555,
             "byte_start": 0,
             "byte_stop": 0,
@@ -7429,7 +7399,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 135,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -7437,7 +7407,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -7449,12 +7419,12 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
               {
-                "start": 3259.02,
+                "start": 3259.14,
                 "stop": 3261.555,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -7511,7 +7481,7 @@
               "ID": 17766,
               "name": "Brett M. Kavanaugh",
               "href": "https://api.oyez.org/people/brett_m_kavanaugh",
-              "view_count": 93,
+              "view_count": 0,
               "last_name": "Kavanaugh",
               "roles": [
                 {
@@ -7531,7 +7501,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -7586,7 +7556,7 @@
               "ID": 17766,
               "name": "Brett M. Kavanaugh",
               "href": "https://api.oyez.org/people/brett_m_kavanaugh",
-              "view_count": 93,
+              "view_count": 0,
               "last_name": "Kavanaugh",
               "roles": [
                 {
@@ -7606,7 +7576,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -7621,7 +7591,7 @@
           },
           {
             "start": 3284.84,
-            "stop": 3312.92,
+            "stop": 3312.925,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -7638,14 +7608,14 @@
             "text_blocks": [
               {
                 "start": 3284.84,
-                "stop": 3285.79,
+                "stop": 3285.8,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "That's exactly right."
               },
               {
-                "start": 3285.79,
-                "stop": 3312.92,
+                "start": 3285.8,
+                "stop": 3312.925,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "And so the idea that we would read into mens rea for these already completed crimes is just detached from Congress's purpose here, which is to impose a sufficiently serious sanction on those who in Congress's judgment pose an increased risk when they possess firearms because of their history of repeatedly engaging in drug trafficking crimes or violent felonies that carry significant penalties, and a -- for the case of drug trafficking crimes, a ten-year maximum sentence or more. If there are no further questions."
@@ -7653,15 +7623,15 @@
             ]
           },
           {
-            "start": 3312.92,
-            "stop": 3316.105,
+            "start": 3312.925,
+            "stop": 3316.1,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 101,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -7681,13 +7651,13 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
               {
-                "start": 3312.92,
-                "stop": 3316.105,
+                "start": 3312.925,
+                "stop": 3316.1,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Thank you, counsel. Mr. Summa, five minutes."
@@ -7697,13 +7667,13 @@
         ]
       },
       {
-        "start": 3316.105,
-        "stop": 3647.72,
+        "start": 3316.1,
+        "stop": 3647.73,
         "byte_start": 0,
         "byte_stop": 0,
         "turns": [
           {
-            "start": 3316.105,
+            "start": 3316.1,
             "stop": 3539.185,
             "byte_start": 0,
             "byte_stop": 0,
@@ -7720,14 +7690,14 @@
             },
             "text_blocks": [
               {
-                "start": 3316.105,
-                "stop": 3329.425,
+                "start": 3316.1,
+                "stop": 3329.43,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "The purpose of the statute is not exactly to tell people who have prior convictions not to possess firearms."
               },
               {
-                "start": 3329.425,
+                "start": 3329.43,
                 "stop": 3388.05,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -7735,13 +7705,13 @@
               },
               {
                 "start": 3388.05,
-                "stop": 3474.54,
+                "stop": 3474.555,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "There the statute proscribed acts or threats involving, followed by a list of crimes such as murder, kidnapping, arson and extortion, and in that context the Court said the term extortion must be regarded in its generic sense. And, to the extent that there's still any lingering ambiguity about the scope of the term \"involving,\" the legislative history that we cited in our initial briefs shows the intent of Congress. When Congress drafted this state offense provision, the history shows that Congress intended to add \"offenses,\" not \"conduct,\" not \"activities,\" but add \"offenses\" described generally, which translates to the generic sense. And I would also point to this Court's Moncrieffe decision, when the clerk was confronted with elicit trafficking in a controlled substance, the Court said illicit -- illicit trafficking in a controlled substance is a generic crime. Compare that to what we have here, phrases such as \"manufacture of a -- of a controlled substance\" and \"distribution of a controlled substance,\" these phrases even more specifically describe generic crimes. Their -- Congress uses models to identify predicate crimes."
               },
               {
-                "start": 3474.54,
+                "start": 3474.555,
                 "stop": 3512.4,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -7765,7 +7735,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -7785,7 +7755,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -7833,7 +7803,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 107,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -7853,19 +7823,19 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
               {
                 "start": 3586.04,
-                "stop": 3589.995,
+                "stop": 3589.98,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Is there any practical difference between those two? I -- I mean, I don't see it."
               },
               {
-                "start": 3589.995,
+                "start": 3589.98,
                 "stop": 3603.01499995,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -7901,14 +7871,14 @@
           },
           {
             "start": 3613.23,
-            "stop": 3613.77,
+            "stop": 3613.765,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 101,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -7928,7 +7898,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -7941,7 +7911,7 @@
               },
               {
                 "start": 3613.38,
-                "stop": 3613.77,
+                "stop": 3613.765,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "Go ahead."
@@ -7949,8 +7919,8 @@
             ]
           },
           {
-            "start": 3613.77,
-            "stop": 3647.72,
+            "start": 3613.765,
+            "stop": 3647.73,
             "byte_start": 0,
             "byte_stop": 0,
             "speaker": {
@@ -7966,7 +7936,7 @@
             },
             "text_blocks": [
               {
-                "start": 3613.77,
+                "start": 3613.765,
                 "stop": 3646.55,
                 "byte_start": 0,
                 "byte_stop": 0,
@@ -7974,7 +7944,7 @@
               },
               {
                 "start": 3646.55,
-                "stop": 3647.72,
+                "stop": 3647.73,
                 "byte_start": 0,
                 "byte_stop": 0,
                 "text": "And I thank you very much."
@@ -7982,7 +7952,7 @@
             ]
           },
           {
-            "start": 3647.72,
+            "start": 3647.73,
             "stop": 3648.565,
             "byte_start": 0,
             "byte_stop": 0,
@@ -7990,7 +7960,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 101,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -8010,12 +7980,12 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
               {
-                "start": 3647.72,
+                "start": 3647.73,
                 "stop": 3648.565,
                 "byte_start": 0,
                 "byte_stop": 0,

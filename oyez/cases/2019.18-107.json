@@ -2,7 +2,7 @@
   "ID": 63125,
   "name": "R.G. & G.R. Harris Funeral Homes Inc. v. Equal Employment Opportunity Commission",
   "href": "https://api.oyez.org/cases/2019/18-107",
-  "view_count": 4744,
+  "view_count": 0,
   "docket_number": "18-107",
   "additional_docket_numbers": null,
   "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
@@ -22,6 +22,13 @@
         1570510800
       ],
       "href": "https://api.oyez.org/case_timeline/case_timeline/54584"
+    },
+    {
+      "event": "Decided",
+      "dates": [
+        1592197200
+      ],
+      "href": "https://api.oyez.org/case_timeline/case_timeline/54729"
     }
   ],
   "lower_court": {
@@ -29,9 +36,9 @@
     "name": "United States Court of Appeals for the Sixth Circuit",
     "href": "https://api.oyez.org/taxonomy/term/11"
   },
-  "facts_of_the_case": "<p>Aimee Stephens (formerly known as Anthony Stephens) worked as a funeral director at R.G. &amp; G.R. Harris Funeral Homes, Inc., which is a closely held for-profit corporation that operates several funeral homes in Michigan. For most of her employment at the Funeral Home, Stephens lived and presented as a man. Shortly after she informed the Funeral Home\u2019s owner and operator that she intended to transition from male to female, she was terminated.</p>\n<p>Stephens filed a complaint with the Equal Employment Opportunity Commission (EEOC) alleging that she had been terminated based on unlawful sex discrimination. After conducting an investigation, the EEOC brought a lawsuit against the Funeral Home charging that it had violated Title VII of the Civil Rights Act of 1964 by terminating Stephen\u2019s employment on the basis of her transgender or transitioning status and her refusal to conform to sex-based stereotypes.</p>\n<p>The district court granted summary judgment to the Funeral Home, and a panel of the US Court of Appeals for the Sixth Circuit reversed, holding that the Funeral Home\u2019s termination of Stephens based on her transgender status constituted sex discrimination in violation of Title VII.</p>\n",
+  "facts_of_the_case": "<p>Aimee Stephens worked as a funeral director at R.G. &amp; G.R. Harris Funeral Homes, Inc., which is a closely held for-profit corporation that operates several funeral homes in Michigan. For most of her employment at the Funeral Home, Stephens lived and presented as a man. Shortly after she informed the Funeral Home\u2019s owner and operator that she intended to transition from male to female, she was terminated.</p>\n<p>Stephens filed a complaint with the Equal Employment Opportunity Commission (EEOC) alleging that she had been terminated based on unlawful sex discrimination. After conducting an investigation, the EEOC brought a lawsuit against the Funeral Home charging that it had violated Title VII of the Civil Rights Act of 1964 by terminating Stephen\u2019s employment on the basis of her transgender or transitioning status and her refusal to conform to sex-based stereotypes.</p>\n<p>The district court granted summary judgment to the Funeral Home, and a panel of the US Court of Appeals for the Sixth Circuit reversed, holding that the Funeral Home\u2019s termination of Stephens based on her transgender status constituted sex discrimination in violation of Title VII.</p>\n",
   "question": "<p>Does Title VII of the Civil Rights Act of 1964 prohibit discrimination against transgender employees based on (1) their status as transgender or (2) sex stereotyping under <a href=\"https://www.oyez.org/cases/1988/87-1167\"><em>Price Waterhouse v. Hopkins</em>, 490 U.S. 228 (1989)</a>?</p>\n",
-  "conclusion": null,
+  "conclusion": "<p>An employer who fires an individual employee merely for being gay or transgender violates Title VII of the Civil Rights Act of 1964. Justice Neil Gorsuch authored the opinion for the 6-3 majority of the Court.</p>\n<p>Title VII prohibits employers from discriminating against any individual \u201cbecause of such individual\u2019s race, color, religion, sex, or national origin.\u201d Looking to the ordinary public meaning of each word and phrase comprising that provision, the Court interpreted to mean that an employer violates Title VII when it intentionally fires an individual employee based, at least in part, on sex. Discrimination on the basis of homosexuality or transgender status requires an employer to intentionally treat employees differently because of their sex\u2014the very practice Title VII prohibits in all manifestations. Although it acknowledged that few in 1964 would have expected Title VII to apply to discrimination against homosexual and transgender persons, the Court gave no weight to legislative history because the language of the statute unambiguously prohibits the discriminatory practice.\u00a0</p>\n<p>Justice Samuel Alito authored a dissenting opinion, in which Justice Clarence Thomas joined, criticizing the majority for attempting to \u201cpass off its decision as the inevitable product of the textualist school of statutory interpretation,\u201d but actually revising Title VII to \u201cbetter reflect the current values of society.</p>\n<p>Justice Brett Kavanaugh authored a dissenting opinion arguing that, as written, Title VII does not prohibit discrimination on the basis of sexual orientation (or by extension, transgender status).</p>\n",
   "advocates": [
     {
       "advocate": {
@@ -81,12 +88,12 @@
   ],
   "oral_argument_audio": [
     {
-      "id": 24839,
+      "id": 25081,
       "title": "Oral Argument - October 08, 2019",
       "public_note": null,
       "unavailable": false,
       "display_title": null,
-      "href": "https://api.oyez.org/case_media/oral_argument_audio/24839"
+      "href": "https://api.oyez.org/case_media/oral_argument_audio/25081"
     }
   ],
   "citation": {
@@ -95,13 +102,507 @@
     "year": null,
     "href": "https://api.oyez.org/case_citation/case_citation/27680"
   },
-  "decisions": null,
+  "decisions": [
+    {
+      "description": "Title VII prohibits an employer from discriminating against an individual on the basis of transgender status.",
+      "votes": [
+        {
+          "member": {
+            "ID": 62836,
+            "name": "Neil Gorsuch",
+            "href": "https://api.oyez.org/people/neil_gorsuch",
+            "view_count": 0,
+            "last_name": "Gorsuch",
+            "roles": [
+              {
+                "id": 3506,
+                "type": "scotus_justice",
+                "date_start": 1491541200,
+                "date_end": 0,
+                "appointing_president": "Donald J. Trump",
+                "role_title": "Associate Justice of the Supreme Court of the United States",
+                "institution_name": "Supreme Court of the United States",
+                "href": "https://api.oyez.org/preson_role/scotus_justice/3506"
+              }
+            ],
+            "thumbnail": {
+              "id": 79753,
+              "mime": "image/png",
+              "size": 121461,
+              "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
+            },
+            "length_of_service": 3220,
+            "identifier": "neil_gorsuch"
+          },
+          "vote": "majority",
+          "opinion_type": "majority",
+          "joining": null,
+          "seniority": 8,
+          "ideology": 0,
+          "href": "https://api.oyez.org/decision_vote/decision_vote/211204"
+        },
+        {
+          "member": {
+            "ID": 15086,
+            "name": "John G. Roberts, Jr.",
+            "href": "https://api.oyez.org/people/john_g_roberts_jr",
+            "view_count": 0,
+            "last_name": "Roberts",
+            "roles": [
+              {
+                "id": 2730,
+                "type": "scotus_justice",
+                "date_start": 1127970000,
+                "date_end": 0,
+                "appointing_president": "George W. Bush",
+                "role_title": "Chief Justice of the United States",
+                "institution_name": "Supreme Court of the United States",
+                "href": "https://api.oyez.org/preson_role/scotus_justice/2730"
+              }
+            ],
+            "thumbnail": {
+              "id": 32683,
+              "mime": "image/png",
+              "size": 52305,
+              "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
+            },
+            "length_of_service": 7428,
+            "identifier": "john_g_roberts_jr"
+          },
+          "vote": "majority",
+          "opinion_type": "none",
+          "joining": [
+            {
+              "ID": 62836,
+              "name": "Neil Gorsuch",
+              "href": "https://api.oyez.org/people/neil_gorsuch",
+              "view_count": 0,
+              "last_name": "Gorsuch",
+              "roles": [
+                {
+                  "id": 3506,
+                  "type": "scotus_justice",
+                  "date_start": 1491541200,
+                  "date_end": 0,
+                  "appointing_president": "Donald J. Trump",
+                  "role_title": "Associate Justice of the Supreme Court of the United States",
+                  "institution_name": "Supreme Court of the United States",
+                  "href": "https://api.oyez.org/preson_role/scotus_justice/3506"
+                }
+              ],
+              "thumbnail": {
+                "id": 79753,
+                "mime": "image/png",
+                "size": 121461,
+                "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
+              },
+              "length_of_service": 3220,
+              "identifier": "neil_gorsuch"
+            }
+          ],
+          "seniority": 1,
+          "ideology": 0,
+          "href": "https://api.oyez.org/decision_vote/decision_vote/211205"
+        },
+        {
+          "member": {
+            "ID": 15139,
+            "name": "Stephen G. Breyer",
+            "href": "https://api.oyez.org/people/stephen_g_breyer",
+            "view_count": 0,
+            "last_name": "Breyer",
+            "roles": [
+              {
+                "id": 2785,
+                "type": "scotus_justice",
+                "date_start": 775890000,
+                "date_end": 1656565200,
+                "appointing_president": "Bill Clinton",
+                "role_title": "Associate Justice of the Supreme Court of the United States",
+                "institution_name": "Supreme Court of the United States",
+                "href": "https://api.oyez.org/preson_role/scotus_justice/2785"
+              }
+            ],
+            "thumbnail": {
+              "id": 32682,
+              "mime": "image/png",
+              "size": 49908,
+              "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
+            },
+            "length_of_service": 10193,
+            "identifier": "stephen_g_breyer"
+          },
+          "vote": "majority",
+          "opinion_type": "none",
+          "joining": [
+            {
+              "ID": 62836,
+              "name": "Neil Gorsuch",
+              "href": "https://api.oyez.org/people/neil_gorsuch",
+              "view_count": 0,
+              "last_name": "Gorsuch",
+              "roles": [
+                {
+                  "id": 3506,
+                  "type": "scotus_justice",
+                  "date_start": 1491541200,
+                  "date_end": 0,
+                  "appointing_president": "Donald J. Trump",
+                  "role_title": "Associate Justice of the Supreme Court of the United States",
+                  "institution_name": "Supreme Court of the United States",
+                  "href": "https://api.oyez.org/preson_role/scotus_justice/3506"
+                }
+              ],
+              "thumbnail": {
+                "id": 79753,
+                "mime": "image/png",
+                "size": 121461,
+                "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
+              },
+              "length_of_service": 3220,
+              "identifier": "neil_gorsuch"
+            }
+          ],
+          "seniority": 4,
+          "ideology": 0,
+          "href": "https://api.oyez.org/decision_vote/decision_vote/211206"
+        },
+        {
+          "member": {
+            "ID": 15084,
+            "name": "Ruth Bader Ginsburg",
+            "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
+            "view_count": 0,
+            "last_name": "Ginsburg",
+            "roles": [
+              {
+                "id": 2728,
+                "type": "scotus_justice",
+                "date_start": 744958800,
+                "date_end": 1600405200,
+                "appointing_president": "Bill Clinton",
+                "role_title": "Associate Justice of the Supreme Court of the United States",
+                "institution_name": "Supreme Court of the United States",
+                "href": "https://api.oyez.org/preson_role/scotus_justice/2728"
+              }
+            ],
+            "thumbnail": {
+              "id": 32681,
+              "mime": "image/png",
+              "size": 45030,
+              "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
+            },
+            "length_of_service": 9901,
+            "identifier": "ruth_bader_ginsburg"
+          },
+          "vote": "majority",
+          "opinion_type": "none",
+          "joining": [
+            {
+              "ID": 62836,
+              "name": "Neil Gorsuch",
+              "href": "https://api.oyez.org/people/neil_gorsuch",
+              "view_count": 0,
+              "last_name": "Gorsuch",
+              "roles": [
+                {
+                  "id": 3506,
+                  "type": "scotus_justice",
+                  "date_start": 1491541200,
+                  "date_end": 0,
+                  "appointing_president": "Donald J. Trump",
+                  "role_title": "Associate Justice of the Supreme Court of the United States",
+                  "institution_name": "Supreme Court of the United States",
+                  "href": "https://api.oyez.org/preson_role/scotus_justice/3506"
+                }
+              ],
+              "thumbnail": {
+                "id": 79753,
+                "mime": "image/png",
+                "size": 121461,
+                "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
+              },
+              "length_of_service": 3220,
+              "identifier": "neil_gorsuch"
+            }
+          ],
+          "seniority": 3,
+          "ideology": 0,
+          "href": "https://api.oyez.org/decision_vote/decision_vote/211207"
+        },
+        {
+          "member": {
+            "ID": 15094,
+            "name": "Elena Kagan",
+            "href": "https://api.oyez.org/people/elena_kagan",
+            "view_count": 0,
+            "last_name": "Kagan",
+            "roles": [
+              {
+                "id": 2738,
+                "type": "scotus_justice",
+                "date_start": 1281157200,
+                "date_end": 0,
+                "appointing_president": "Barack Obama",
+                "role_title": "Associate Justice of the Supreme Court of the United States",
+                "institution_name": "Supreme Court of the United States",
+                "href": "https://api.oyez.org/preson_role/scotus_justice/2738"
+              }
+            ],
+            "thumbnail": {
+              "id": 32690,
+              "mime": "image/png",
+              "size": 44456,
+              "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
+            },
+            "length_of_service": 5655,
+            "identifier": "elena_kagan"
+          },
+          "vote": "majority",
+          "opinion_type": "none",
+          "joining": [
+            {
+              "ID": 62836,
+              "name": "Neil Gorsuch",
+              "href": "https://api.oyez.org/people/neil_gorsuch",
+              "view_count": 0,
+              "last_name": "Gorsuch",
+              "roles": [
+                {
+                  "id": 3506,
+                  "type": "scotus_justice",
+                  "date_start": 1491541200,
+                  "date_end": 0,
+                  "appointing_president": "Donald J. Trump",
+                  "role_title": "Associate Justice of the Supreme Court of the United States",
+                  "institution_name": "Supreme Court of the United States",
+                  "href": "https://api.oyez.org/preson_role/scotus_justice/3506"
+                }
+              ],
+              "thumbnail": {
+                "id": 79753,
+                "mime": "image/png",
+                "size": 121461,
+                "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
+              },
+              "length_of_service": 3220,
+              "identifier": "neil_gorsuch"
+            }
+          ],
+          "seniority": 7,
+          "ideology": 0,
+          "href": "https://api.oyez.org/decision_vote/decision_vote/211208"
+        },
+        {
+          "member": {
+            "ID": 15131,
+            "name": "Sonia Sotomayor",
+            "href": "https://api.oyez.org/people/sonia_sotomayor",
+            "view_count": 0,
+            "last_name": "Sotomayor",
+            "roles": [
+              {
+                "id": 2776,
+                "type": "scotus_justice",
+                "date_start": 1249707600,
+                "date_end": 0,
+                "appointing_president": "Barack Obama",
+                "role_title": "Associate Justice of the Supreme Court of the United States",
+                "institution_name": "Supreme Court of the United States",
+                "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
+              }
+            ],
+            "thumbnail": {
+              "id": 32685,
+              "mime": "image/png",
+              "size": 50379,
+              "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
+            },
+            "length_of_service": 6019,
+            "identifier": "sonia_sotomayor"
+          },
+          "vote": "majority",
+          "opinion_type": "none",
+          "joining": [
+            {
+              "ID": 62836,
+              "name": "Neil Gorsuch",
+              "href": "https://api.oyez.org/people/neil_gorsuch",
+              "view_count": 0,
+              "last_name": "Gorsuch",
+              "roles": [
+                {
+                  "id": 3506,
+                  "type": "scotus_justice",
+                  "date_start": 1491541200,
+                  "date_end": 0,
+                  "appointing_president": "Donald J. Trump",
+                  "role_title": "Associate Justice of the Supreme Court of the United States",
+                  "institution_name": "Supreme Court of the United States",
+                  "href": "https://api.oyez.org/preson_role/scotus_justice/3506"
+                }
+              ],
+              "thumbnail": {
+                "id": 79753,
+                "mime": "image/png",
+                "size": 121461,
+                "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
+              },
+              "length_of_service": 3220,
+              "identifier": "neil_gorsuch"
+            }
+          ],
+          "seniority": 6,
+          "ideology": 0,
+          "href": "https://api.oyez.org/decision_vote/decision_vote/211209"
+        },
+        {
+          "member": {
+            "ID": 15068,
+            "name": "Samuel A. Alito, Jr.",
+            "href": "https://api.oyez.org/people/samuel_a_alito_jr",
+            "view_count": 0,
+            "last_name": "Alito",
+            "roles": [
+              {
+                "id": 2712,
+                "type": "scotus_justice",
+                "date_start": 1138687200,
+                "date_end": 0,
+                "appointing_president": "George W. Bush",
+                "role_title": "Associate Justice of the Supreme Court of the United States",
+                "institution_name": "Supreme Court of the United States",
+                "href": "https://api.oyez.org/preson_role/scotus_justice/2712"
+              }
+            ],
+            "thumbnail": {
+              "id": 32684,
+              "mime": "image/png",
+              "size": 44799,
+              "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
+            },
+            "length_of_service": 7304,
+            "identifier": "samuel_a_alito_jr"
+          },
+          "vote": "minority",
+          "opinion_type": "dissent",
+          "joining": null,
+          "seniority": 5,
+          "ideology": 0,
+          "href": "https://api.oyez.org/decision_vote/decision_vote/211210"
+        },
+        {
+          "member": {
+            "ID": 15100,
+            "name": "Clarence Thomas",
+            "href": "https://api.oyez.org/people/clarence_thomas",
+            "view_count": 0,
+            "last_name": "Thomas",
+            "roles": [
+              {
+                "id": 2744,
+                "type": "scotus_justice",
+                "date_start": 688194000,
+                "date_end": 0,
+                "appointing_president": "George H. W. Bush",
+                "role_title": "Associate Justice of the Supreme Court of the United States",
+                "institution_name": "Supreme Court of the United States",
+                "href": "https://api.oyez.org/preson_role/scotus_justice/2744"
+              }
+            ],
+            "thumbnail": {
+              "id": 32680,
+              "mime": "image/png",
+              "size": 49064,
+              "href": "https://api.oyez.org/sites/default/files/images/people/clarence_thomas/clarence_thomas.thumb.png"
+            },
+            "length_of_service": 12518,
+            "identifier": "clarence_thomas"
+          },
+          "vote": "minority",
+          "opinion_type": "none",
+          "joining": [
+            {
+              "ID": 15068,
+              "name": "Samuel A. Alito, Jr.",
+              "href": "https://api.oyez.org/people/samuel_a_alito_jr",
+              "view_count": 0,
+              "last_name": "Alito",
+              "roles": [
+                {
+                  "id": 2712,
+                  "type": "scotus_justice",
+                  "date_start": 1138687200,
+                  "date_end": 0,
+                  "appointing_president": "George W. Bush",
+                  "role_title": "Associate Justice of the Supreme Court of the United States",
+                  "institution_name": "Supreme Court of the United States",
+                  "href": "https://api.oyez.org/preson_role/scotus_justice/2712"
+                }
+              ],
+              "thumbnail": {
+                "id": 32684,
+                "mime": "image/png",
+                "size": 44799,
+                "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
+              },
+              "length_of_service": 7304,
+              "identifier": "samuel_a_alito_jr"
+            }
+          ],
+          "seniority": 2,
+          "ideology": 0,
+          "href": "https://api.oyez.org/decision_vote/decision_vote/211211"
+        },
+        {
+          "member": {
+            "ID": 17766,
+            "name": "Brett M. Kavanaugh",
+            "href": "https://api.oyez.org/people/brett_m_kavanaugh",
+            "view_count": 0,
+            "last_name": "Kavanaugh",
+            "roles": [
+              {
+                "id": 3507,
+                "type": "scotus_justice",
+                "date_start": 1538802000,
+                "date_end": 0,
+                "appointing_president": "Donald J. Trump",
+                "role_title": "Associate Justice of the Supreme Court of the United States",
+                "institution_name": "Supreme Court of the United States",
+                "href": "https://api.oyez.org/preson_role/scotus_justice/3507"
+              }
+            ],
+            "thumbnail": {
+              "id": 80518,
+              "mime": "image/png",
+              "size": 91566,
+              "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
+            },
+            "length_of_service": 2673,
+            "identifier": "brett_m_kavanaugh"
+          },
+          "vote": "minority",
+          "opinion_type": "dissent",
+          "joining": null,
+          "seniority": 9,
+          "ideology": 0,
+          "href": "https://api.oyez.org/decision_vote/decision_vote/211212"
+        }
+      ],
+      "majority_vote": 6,
+      "minority_vote": 3,
+      "winning_party": "EEOC",
+      "decision_type": "majority opinion",
+      "href": "https://api.oyez.org/case_decision/case_decision/17046"
+    }
+  ],
   "first_party_label": "Petitioner",
   "second_party_label": "Respondent",
   "heard_by": [
     {
       "ID": 63037,
-      "name": "Roberts Court (2018-)",
+      "name": "Roberts Court (2018-2020)",
       "href": "https://api.oyez.org/courts/roberts10",
       "view_count": 0,
       "members": [
@@ -109,7 +610,7 @@
           "ID": 15086,
           "name": "John G. Roberts, Jr.",
           "href": "https://api.oyez.org/people/john_g_roberts_jr",
-          "view_count": 203,
+          "view_count": 0,
           "last_name": "Roberts",
           "roles": [
             {
@@ -129,14 +630,14 @@
             "size": 52305,
             "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
           },
-          "length_of_service": 3842,
+          "length_of_service": 7428,
           "identifier": "john_g_roberts_jr"
         },
         {
           "ID": 15100,
           "name": "Clarence Thomas",
           "href": "https://api.oyez.org/people/clarence_thomas",
-          "view_count": 475,
+          "view_count": 0,
           "last_name": "Thomas",
           "roles": [
             {
@@ -156,21 +657,21 @@
             "size": 49064,
             "href": "https://api.oyez.org/sites/default/files/images/people/clarence_thomas/clarence_thomas.thumb.png"
           },
-          "length_of_service": 10136,
+          "length_of_service": 12518,
           "identifier": "clarence_thomas"
         },
         {
           "ID": 15084,
           "name": "Ruth Bader Ginsburg",
           "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-          "view_count": 383,
+          "view_count": 0,
           "last_name": "Ginsburg",
           "roles": [
             {
               "id": 2728,
               "type": "scotus_justice",
               "date_start": 744958800,
-              "date_end": 0,
+              "date_end": 1600405200,
               "appointing_president": "Bill Clinton",
               "role_title": "Associate Justice of the Supreme Court of the United States",
               "institution_name": "Supreme Court of the United States",
@@ -183,21 +684,21 @@
             "size": 45030,
             "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
           },
-          "length_of_service": 9591,
+          "length_of_service": 9901,
           "identifier": "ruth_bader_ginsburg"
         },
         {
           "ID": 15139,
           "name": "Stephen G. Breyer",
           "href": "https://api.oyez.org/people/stephen_g_breyer",
-          "view_count": 253,
+          "view_count": 0,
           "last_name": "Breyer",
           "roles": [
             {
               "id": 2785,
               "type": "scotus_justice",
               "date_start": 775890000,
-              "date_end": 0,
+              "date_end": 1656565200,
               "appointing_president": "Bill Clinton",
               "role_title": "Associate Justice of the Supreme Court of the United States",
               "institution_name": "Supreme Court of the United States",
@@ -210,14 +711,14 @@
             "size": 49908,
             "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
           },
-          "length_of_service": 7917,
+          "length_of_service": 10193,
           "identifier": "stephen_g_breyer"
         },
         {
           "ID": 15068,
           "name": "Samuel A. Alito, Jr.",
           "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-          "view_count": 247,
+          "view_count": 0,
           "last_name": "Alito",
           "roles": [
             {
@@ -237,14 +738,14 @@
             "size": 44799,
             "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
           },
-          "length_of_service": 4311,
+          "length_of_service": 7304,
           "identifier": "samuel_a_alito_jr"
         },
         {
           "ID": 15131,
           "name": "Sonia Sotomayor",
           "href": "https://api.oyez.org/people/sonia_sotomayor",
-          "view_count": 293,
+          "view_count": 0,
           "last_name": "Sotomayor",
           "roles": [
             {
@@ -252,7 +753,7 @@
               "type": "scotus_justice",
               "date_start": 1249707600,
               "date_end": 0,
-              "appointing_president": null,
+              "appointing_president": "Barack Obama",
               "role_title": "Associate Justice of the Supreme Court of the United States",
               "institution_name": "Supreme Court of the United States",
               "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -264,14 +765,14 @@
             "size": 50379,
             "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
           },
-          "length_of_service": 2433,
+          "length_of_service": 6019,
           "identifier": "sonia_sotomayor"
         },
         {
           "ID": 15094,
           "name": "Elena Kagan",
           "href": "https://api.oyez.org/people/elena_kagan",
-          "view_count": 317,
+          "view_count": 0,
           "last_name": "Kagan",
           "roles": [
             {
@@ -291,14 +792,14 @@
             "size": 44456,
             "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
           },
-          "length_of_service": 2762,
+          "length_of_service": 5655,
           "identifier": "elena_kagan"
         },
         {
           "ID": 62836,
           "name": "Neil Gorsuch",
           "href": "https://api.oyez.org/people/neil_gorsuch",
-          "view_count": 228,
+          "view_count": 0,
           "last_name": "Gorsuch",
           "roles": [
             {
@@ -318,14 +819,14 @@
             "size": 121461,
             "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
           },
-          "length_of_service": 104,
+          "length_of_service": 3220,
           "identifier": "neil_gorsuch"
         },
         {
           "ID": 17766,
           "name": "Brett M. Kavanaugh",
           "href": "https://api.oyez.org/people/brett_m_kavanaugh",
-          "view_count": 235,
+          "view_count": 0,
           "last_name": "Kavanaugh",
           "roles": [
             {
@@ -345,21 +846,289 @@
             "size": 91566,
             "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
           },
-          "length_of_service": 97,
+          "length_of_service": 2673,
           "identifier": "brett_m_kavanaugh"
         }
       ],
       "court_start": 1538974800,
-      "images": null,
+      "images": [
+        {
+          "id": 80961,
+          "mime": "image/jpeg",
+          "size": 1721453,
+          "href": "https://api.oyez.org/sites/default/files/filefield_paths/2018%20Group.jpg"
+        }
+      ],
       "identifier": "roberts10"
     }
   ],
-  "decided_by": null,
+  "decided_by": {
+    "ID": 63037,
+    "name": "Roberts Court (2018-2020)",
+    "href": "https://api.oyez.org/courts/roberts10",
+    "view_count": 0,
+    "members": [
+      {
+        "ID": 15086,
+        "name": "John G. Roberts, Jr.",
+        "href": "https://api.oyez.org/people/john_g_roberts_jr",
+        "view_count": 0,
+        "last_name": "Roberts",
+        "roles": [
+          {
+            "id": 2730,
+            "type": "scotus_justice",
+            "date_start": 1127970000,
+            "date_end": 0,
+            "appointing_president": "George W. Bush",
+            "role_title": "Chief Justice of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2730"
+          }
+        ],
+        "thumbnail": {
+          "id": 32683,
+          "mime": "image/png",
+          "size": 52305,
+          "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
+        },
+        "length_of_service": 7428,
+        "identifier": "john_g_roberts_jr"
+      },
+      {
+        "ID": 15100,
+        "name": "Clarence Thomas",
+        "href": "https://api.oyez.org/people/clarence_thomas",
+        "view_count": 0,
+        "last_name": "Thomas",
+        "roles": [
+          {
+            "id": 2744,
+            "type": "scotus_justice",
+            "date_start": 688194000,
+            "date_end": 0,
+            "appointing_president": "George H. W. Bush",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2744"
+          }
+        ],
+        "thumbnail": {
+          "id": 32680,
+          "mime": "image/png",
+          "size": 49064,
+          "href": "https://api.oyez.org/sites/default/files/images/people/clarence_thomas/clarence_thomas.thumb.png"
+        },
+        "length_of_service": 12518,
+        "identifier": "clarence_thomas"
+      },
+      {
+        "ID": 15084,
+        "name": "Ruth Bader Ginsburg",
+        "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
+        "view_count": 0,
+        "last_name": "Ginsburg",
+        "roles": [
+          {
+            "id": 2728,
+            "type": "scotus_justice",
+            "date_start": 744958800,
+            "date_end": 1600405200,
+            "appointing_president": "Bill Clinton",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2728"
+          }
+        ],
+        "thumbnail": {
+          "id": 32681,
+          "mime": "image/png",
+          "size": 45030,
+          "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
+        },
+        "length_of_service": 9901,
+        "identifier": "ruth_bader_ginsburg"
+      },
+      {
+        "ID": 15139,
+        "name": "Stephen G. Breyer",
+        "href": "https://api.oyez.org/people/stephen_g_breyer",
+        "view_count": 0,
+        "last_name": "Breyer",
+        "roles": [
+          {
+            "id": 2785,
+            "type": "scotus_justice",
+            "date_start": 775890000,
+            "date_end": 1656565200,
+            "appointing_president": "Bill Clinton",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2785"
+          }
+        ],
+        "thumbnail": {
+          "id": 32682,
+          "mime": "image/png",
+          "size": 49908,
+          "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
+        },
+        "length_of_service": 10193,
+        "identifier": "stephen_g_breyer"
+      },
+      {
+        "ID": 15068,
+        "name": "Samuel A. Alito, Jr.",
+        "href": "https://api.oyez.org/people/samuel_a_alito_jr",
+        "view_count": 0,
+        "last_name": "Alito",
+        "roles": [
+          {
+            "id": 2712,
+            "type": "scotus_justice",
+            "date_start": 1138687200,
+            "date_end": 0,
+            "appointing_president": "George W. Bush",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2712"
+          }
+        ],
+        "thumbnail": {
+          "id": 32684,
+          "mime": "image/png",
+          "size": 44799,
+          "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
+        },
+        "length_of_service": 7304,
+        "identifier": "samuel_a_alito_jr"
+      },
+      {
+        "ID": 15131,
+        "name": "Sonia Sotomayor",
+        "href": "https://api.oyez.org/people/sonia_sotomayor",
+        "view_count": 0,
+        "last_name": "Sotomayor",
+        "roles": [
+          {
+            "id": 2776,
+            "type": "scotus_justice",
+            "date_start": 1249707600,
+            "date_end": 0,
+            "appointing_president": "Barack Obama",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
+          }
+        ],
+        "thumbnail": {
+          "id": 32685,
+          "mime": "image/png",
+          "size": 50379,
+          "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
+        },
+        "length_of_service": 6019,
+        "identifier": "sonia_sotomayor"
+      },
+      {
+        "ID": 15094,
+        "name": "Elena Kagan",
+        "href": "https://api.oyez.org/people/elena_kagan",
+        "view_count": 0,
+        "last_name": "Kagan",
+        "roles": [
+          {
+            "id": 2738,
+            "type": "scotus_justice",
+            "date_start": 1281157200,
+            "date_end": 0,
+            "appointing_president": "Barack Obama",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2738"
+          }
+        ],
+        "thumbnail": {
+          "id": 32690,
+          "mime": "image/png",
+          "size": 44456,
+          "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
+        },
+        "length_of_service": 5655,
+        "identifier": "elena_kagan"
+      },
+      {
+        "ID": 62836,
+        "name": "Neil Gorsuch",
+        "href": "https://api.oyez.org/people/neil_gorsuch",
+        "view_count": 0,
+        "last_name": "Gorsuch",
+        "roles": [
+          {
+            "id": 3506,
+            "type": "scotus_justice",
+            "date_start": 1491541200,
+            "date_end": 0,
+            "appointing_president": "Donald J. Trump",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/3506"
+          }
+        ],
+        "thumbnail": {
+          "id": 79753,
+          "mime": "image/png",
+          "size": 121461,
+          "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
+        },
+        "length_of_service": 3220,
+        "identifier": "neil_gorsuch"
+      },
+      {
+        "ID": 17766,
+        "name": "Brett M. Kavanaugh",
+        "href": "https://api.oyez.org/people/brett_m_kavanaugh",
+        "view_count": 0,
+        "last_name": "Kavanaugh",
+        "roles": [
+          {
+            "id": 3507,
+            "type": "scotus_justice",
+            "date_start": 1538802000,
+            "date_end": 0,
+            "appointing_president": "Donald J. Trump",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/3507"
+          }
+        ],
+        "thumbnail": {
+          "id": 80518,
+          "mime": "image/png",
+          "size": 91566,
+          "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
+        },
+        "length_of_service": 2673,
+        "identifier": "brett_m_kavanaugh"
+      }
+    ],
+    "court_start": 1538974800,
+    "images": [
+      {
+        "id": 80961,
+        "mime": "image/jpeg",
+        "size": 1721453,
+        "href": "https://api.oyez.org/sites/default/files/filefield_paths/2018%20Group.jpg"
+      }
+    ],
+    "identifier": "roberts10"
+  },
   "term": "2019",
   "location": null,
   "opinion_announcement": null,
-  "description": "A case in which the Court will decide whether Title VII of the Civil Rights Act of 1964 prohibits discrimination against transgender employees based on (1) their status as transgender or (2) sex stereotyping under Price Waterhouse v. Hopkins, 490 U.S. 228 (1989).",
+  "description": "A case in which the Court held that Title VII of the Civil Rights Act of 1964 prohibits discrimination against transgender employees based on their status as transgender.",
   "written_opinion": null,
   "related_cases": null,
-  "justia_url": null
+  "justia_url": "https://supreme.justia.com/cases/federal/us/2019/18-107/",
+  "argument2_url": "https://argument2.oyez.org/2019/r-g-g-r-harris-funeral-homes-inc-v-equal-employment-opportunity-commission/"
 }

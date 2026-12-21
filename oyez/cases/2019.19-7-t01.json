@@ -6,7 +6,19 @@
       "id": 80875,
       "mime": "audio/mpeg",
       "size": 17930621,
-      "href": "https://api.oyez.org/sites/default/files/case_data/2019/19-7/19-7_20200303-argument.delivery.mp3"
+      "href": "https://s3.amazonaws.com/oyez.case-media.mp3/case_data/2019/19-7/19-7_20200303-argument.delivery.mp3"
+    },
+    {
+      "id": 81671,
+      "mime": "audio/ogg",
+      "size": 45208905,
+      "href": "https://s3.amazonaws.com/oyez.case-media.ogg/case_data/2019/19-7/19-7_20200303-argument.ogg"
+    },
+    {
+      "id": 81672,
+      "mime": "application/x-mpegURL",
+      "size": 73317,
+      "href": "https://s3.amazonaws.com/oyez.case-media.hls/case_data/2019/19-7/19-7_20200303-argument.m3u8"
     }
   ],
   "transcript": {
@@ -28,7 +40,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -48,7 +60,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -124,14 +136,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 291,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -144,7 +156,7 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
@@ -220,14 +232,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 291,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -240,7 +252,7 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
@@ -262,7 +274,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 187,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -270,7 +282,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -282,7 +294,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -304,14 +316,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 291,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -324,7 +336,7 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
@@ -379,7 +391,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 187,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -387,7 +399,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -399,7 +411,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -475,7 +487,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 187,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -483,7 +495,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -495,7 +507,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -557,7 +569,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 187,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -565,7 +577,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -577,7 +589,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -653,14 +665,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 291,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -673,7 +685,7 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
@@ -749,7 +761,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -769,7 +781,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -858,7 +870,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -880,7 +892,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 150,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -900,7 +912,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -948,7 +960,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 150,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -968,7 +980,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -1010,7 +1022,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -1085,7 +1097,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -1161,7 +1173,7 @@
               "ID": 15094,
               "name": "Elena Kagan",
               "href": "https://api.oyez.org/people/elena_kagan",
-              "view_count": 169,
+              "view_count": 0,
               "last_name": "Kagan",
               "roles": [
                 {
@@ -1181,7 +1193,7 @@
                 "size": 44456,
                 "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
               },
-              "length_of_service": 2762,
+              "length_of_service": 5655,
               "identifier": "elena_kagan"
             },
             "text_blocks": [
@@ -1229,7 +1241,7 @@
               "ID": 15094,
               "name": "Elena Kagan",
               "href": "https://api.oyez.org/people/elena_kagan",
-              "view_count": 169,
+              "view_count": 0,
               "last_name": "Kagan",
               "roles": [
                 {
@@ -1249,7 +1261,7 @@
                 "size": 44456,
                 "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
               },
-              "length_of_service": 2762,
+              "length_of_service": 5655,
               "identifier": "elena_kagan"
             },
             "text_blocks": [
@@ -1285,7 +1297,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -1305,7 +1317,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -1400,7 +1412,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -1420,7 +1432,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -1468,7 +1480,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -1488,7 +1500,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -1586,14 +1598,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 291,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -1606,7 +1618,7 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
@@ -1654,14 +1666,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 291,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -1674,7 +1686,7 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
@@ -1729,14 +1741,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 291,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -1749,7 +1761,7 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
@@ -1804,14 +1816,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 291,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -1824,7 +1836,7 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
@@ -1900,7 +1912,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 150,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -1920,7 +1932,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -1968,7 +1980,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 150,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -1988,7 +2000,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -2057,7 +2069,7 @@
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -2070,7 +2082,7 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
@@ -2153,14 +2165,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 291,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -2173,7 +2185,7 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
@@ -2235,14 +2247,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 291,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -2255,7 +2267,7 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
@@ -2317,14 +2329,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 291,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -2337,7 +2349,7 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
@@ -2399,7 +2411,7 @@
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -2412,7 +2424,7 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
@@ -2474,7 +2486,7 @@
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -2487,7 +2499,7 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
@@ -2542,7 +2554,7 @@
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -2555,7 +2567,7 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
@@ -2610,7 +2622,7 @@
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -2623,7 +2635,7 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
@@ -2685,7 +2697,7 @@
               "ID": 15094,
               "name": "Elena Kagan",
               "href": "https://api.oyez.org/people/elena_kagan",
-              "view_count": 169,
+              "view_count": 0,
               "last_name": "Kagan",
               "roles": [
                 {
@@ -2705,7 +2717,7 @@
                 "size": 44456,
                 "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
               },
-              "length_of_service": 2762,
+              "length_of_service": 5655,
               "identifier": "elena_kagan"
             },
             "text_blocks": [
@@ -2753,7 +2765,7 @@
               "ID": 15094,
               "name": "Elena Kagan",
               "href": "https://api.oyez.org/people/elena_kagan",
-              "view_count": 169,
+              "view_count": 0,
               "last_name": "Kagan",
               "roles": [
                 {
@@ -2773,7 +2785,7 @@
                 "size": 44456,
                 "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
               },
-              "length_of_service": 2762,
+              "length_of_service": 5655,
               "identifier": "elena_kagan"
             },
             "text_blocks": [
@@ -2828,7 +2840,7 @@
               "ID": 15094,
               "name": "Elena Kagan",
               "href": "https://api.oyez.org/people/elena_kagan",
-              "view_count": 169,
+              "view_count": 0,
               "last_name": "Kagan",
               "roles": [
                 {
@@ -2848,7 +2860,7 @@
                 "size": 44456,
                 "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
               },
-              "length_of_service": 2762,
+              "length_of_service": 5655,
               "identifier": "elena_kagan"
             },
             "text_blocks": [
@@ -2938,7 +2950,7 @@
               "ID": 15094,
               "name": "Elena Kagan",
               "href": "https://api.oyez.org/people/elena_kagan",
-              "view_count": 169,
+              "view_count": 0,
               "last_name": "Kagan",
               "roles": [
                 {
@@ -2958,7 +2970,7 @@
                 "size": 44456,
                 "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
               },
-              "length_of_service": 2762,
+              "length_of_service": 5655,
               "identifier": "elena_kagan"
             },
             "text_blocks": [
@@ -3055,7 +3067,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -3075,7 +3087,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -3150,7 +3162,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -3218,7 +3230,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -3314,7 +3326,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -3382,7 +3394,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -3450,7 +3462,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -3505,7 +3517,7 @@
               "ID": 15094,
               "name": "Elena Kagan",
               "href": "https://api.oyez.org/people/elena_kagan",
-              "view_count": 169,
+              "view_count": 0,
               "last_name": "Kagan",
               "roles": [
                 {
@@ -3525,7 +3537,7 @@
                 "size": 44456,
                 "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
               },
-              "length_of_service": 2762,
+              "length_of_service": 5655,
               "identifier": "elena_kagan"
             },
             "text_blocks": [
@@ -3573,7 +3585,7 @@
               "ID": 15094,
               "name": "Elena Kagan",
               "href": "https://api.oyez.org/people/elena_kagan",
-              "view_count": 169,
+              "view_count": 0,
               "last_name": "Kagan",
               "roles": [
                 {
@@ -3593,7 +3605,7 @@
                 "size": 44456,
                 "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
               },
-              "length_of_service": 2762,
+              "length_of_service": 5655,
               "identifier": "elena_kagan"
             },
             "text_blocks": [
@@ -3703,7 +3715,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -3772,7 +3784,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 150,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -3792,7 +3804,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -3861,7 +3873,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -3881,7 +3893,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -3929,7 +3941,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -3949,7 +3961,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -4053,7 +4065,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -4121,7 +4133,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -4203,7 +4215,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -4271,7 +4283,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -4353,7 +4365,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -4428,7 +4440,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -4510,7 +4522,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -4552,7 +4564,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -4620,7 +4632,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -4688,7 +4700,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -4763,7 +4775,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -4845,7 +4857,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -4920,7 +4932,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -4988,7 +5000,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -5056,7 +5068,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -5138,7 +5150,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -5193,7 +5205,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 150,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -5213,7 +5225,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -5268,7 +5280,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 150,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -5288,7 +5300,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -5343,7 +5355,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 150,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -5363,7 +5375,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -5459,7 +5471,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -5534,7 +5546,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -5596,7 +5608,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -5616,7 +5628,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -5726,7 +5738,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -5808,7 +5820,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -5911,7 +5923,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -5979,7 +5991,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -6054,7 +6066,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -6076,7 +6088,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -6096,7 +6108,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -6118,7 +6130,7 @@
               "ID": 15094,
               "name": "Elena Kagan",
               "href": "https://api.oyez.org/people/elena_kagan",
-              "view_count": 169,
+              "view_count": 0,
               "last_name": "Kagan",
               "roles": [
                 {
@@ -6138,7 +6150,7 @@
                 "size": 44456,
                 "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
               },
-              "length_of_service": 2762,
+              "length_of_service": 5655,
               "identifier": "elena_kagan"
             },
             "text_blocks": [
@@ -6160,7 +6172,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -6180,7 +6192,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -6276,7 +6288,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -6344,7 +6356,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -6412,7 +6424,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -6480,7 +6492,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -6548,7 +6560,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -6623,7 +6635,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -6705,7 +6717,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -6794,7 +6806,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -6816,7 +6828,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -6836,7 +6848,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -6878,7 +6890,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -6947,7 +6959,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -6967,7 +6979,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -7022,7 +7034,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 150,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -7042,7 +7054,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -7104,7 +7116,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 150,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -7124,7 +7136,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -7179,7 +7191,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 187,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -7187,7 +7199,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -7199,7 +7211,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -7247,7 +7259,7 @@
               "ID": 15131,
               "name": "Sonia Sotomayor",
               "href": "https://api.oyez.org/people/sonia_sotomayor",
-              "view_count": 187,
+              "view_count": 0,
               "last_name": "Sotomayor",
               "roles": [
                 {
@@ -7255,7 +7267,7 @@
                   "type": "scotus_justice",
                   "date_start": 1249707600,
                   "date_end": 0,
-                  "appointing_president": null,
+                  "appointing_president": "Barack Obama",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
                   "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
@@ -7267,7 +7279,7 @@
                 "size": 50379,
                 "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
               },
-              "length_of_service": 2433,
+              "length_of_service": 6019,
               "identifier": "sonia_sotomayor"
             },
             "text_blocks": [
@@ -7364,7 +7376,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -7384,7 +7396,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -7406,7 +7418,7 @@
               "ID": 15094,
               "name": "Elena Kagan",
               "href": "https://api.oyez.org/people/elena_kagan",
-              "view_count": 169,
+              "view_count": 0,
               "last_name": "Kagan",
               "roles": [
                 {
@@ -7426,7 +7438,7 @@
                 "size": 44456,
                 "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
               },
-              "length_of_service": 2762,
+              "length_of_service": 5655,
               "identifier": "elena_kagan"
             },
             "text_blocks": [
@@ -7448,7 +7460,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -7468,7 +7480,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -7523,7 +7535,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -7543,7 +7555,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -7605,7 +7617,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -7625,7 +7637,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -7647,14 +7659,14 @@
               "ID": 15084,
               "name": "Ruth Bader Ginsburg",
               "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-              "view_count": 291,
+              "view_count": 0,
               "last_name": "Ginsburg",
               "roles": [
                 {
                   "id": 2728,
                   "type": "scotus_justice",
                   "date_start": 744958800,
-                  "date_end": 0,
+                  "date_end": 1600405200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -7667,7 +7679,7 @@
                 "size": 45030,
                 "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
               },
-              "length_of_service": 9591,
+              "length_of_service": 9901,
               "identifier": "ruth_bader_ginsburg"
             },
             "text_blocks": [
@@ -7722,7 +7734,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -7742,7 +7754,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -7833,7 +7845,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -7853,7 +7865,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -7922,7 +7934,7 @@
                   "id": 2785,
                   "type": "scotus_justice",
                   "date_start": 775890000,
-                  "date_end": 0,
+                  "date_end": 1656565200,
                   "appointing_president": "Bill Clinton",
                   "role_title": "Associate Justice of the Supreme Court of the United States",
                   "institution_name": "Supreme Court of the United States",
@@ -7935,7 +7947,7 @@
                 "size": 49908,
                 "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
               },
-              "length_of_service": 7917,
+              "length_of_service": 10193,
               "identifier": "stephen_g_breyer"
             },
             "text_blocks": [
@@ -8024,7 +8036,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -8092,7 +8104,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -8174,7 +8186,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -8249,7 +8261,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -8331,7 +8343,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -8373,7 +8385,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -8415,7 +8427,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -8464,7 +8476,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -8513,7 +8525,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -8588,7 +8600,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -8677,7 +8689,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -8753,7 +8765,7 @@
               "ID": 15094,
               "name": "Elena Kagan",
               "href": "https://api.oyez.org/people/elena_kagan",
-              "view_count": 169,
+              "view_count": 0,
               "last_name": "Kagan",
               "roles": [
                 {
@@ -8773,7 +8785,7 @@
                 "size": 44456,
                 "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
               },
-              "length_of_service": 2762,
+              "length_of_service": 5655,
               "identifier": "elena_kagan"
             },
             "text_blocks": [
@@ -8835,7 +8847,7 @@
               "ID": 15068,
               "name": "Samuel A. Alito, Jr.",
               "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-              "view_count": 150,
+              "view_count": 0,
               "last_name": "Alito",
               "roles": [
                 {
@@ -8855,7 +8867,7 @@
                 "size": 44799,
                 "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
               },
-              "length_of_service": 4311,
+              "length_of_service": 7304,
               "identifier": "samuel_a_alito_jr"
             },
             "text_blocks": [
@@ -8923,7 +8935,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -8991,7 +9003,7 @@
                 "size": 91566,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/Kavanaugh-thumb.png"
               },
-              "length_of_service": 97,
+              "length_of_service": 2673,
               "identifier": "brett_m_kavanaugh"
             },
             "text_blocks": [
@@ -9039,7 +9051,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -9059,7 +9071,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -9121,7 +9133,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -9141,7 +9153,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -9209,7 +9221,7 @@
                 "size": 121461,
                 "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
               },
-              "length_of_service": 1021,
+              "length_of_service": 3220,
               "identifier": "neil_gorsuch"
             },
             "text_blocks": [
@@ -9278,7 +9290,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -9298,7 +9310,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -9346,7 +9358,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -9366,7 +9378,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [
@@ -9457,7 +9469,7 @@
               "ID": 15086,
               "name": "John G. Roberts, Jr.",
               "href": "https://api.oyez.org/people/john_g_roberts_jr",
-              "view_count": 162,
+              "view_count": 0,
               "last_name": "Roberts",
               "roles": [
                 {
@@ -9477,7 +9489,7 @@
                 "size": 52305,
                 "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
               },
-              "length_of_service": 3842,
+              "length_of_service": 7428,
               "identifier": "john_g_roberts_jr"
             },
             "text_blocks": [

@@ -1,353 +1,819 @@
 {
-  "decisions": null,
+  "ID": 62767,
+  "name": "Hernandez v. Mesa",
   "href": "https://api.oyez.org/cases/2016/15-118",
-  "second_party": "Jesus Mesa, Jr.",
+  "view_count": 0,
+  "docket_number": "15-118",
+  "additional_docket_numbers": null,
+  "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
   "first_party": "Jesus C. Hernandez, et al.",
-  "advocates": [
-    {
-      "href": "https://api.oyez.org/case_advocate/case_advocate/22191",
-      "advocate_description": "on behalf of petitioners",
-      "advocate": {
-        "href": "https://api.oyez.org/people/robert_c_hilliard",
-        "ID": 62812,
-        "last_name": "Hilliard",
-        "thumbnail": null,
-        "length_of_service": 0,
-        "view_count": 0,
-        "identifier": "robert_c_hilliard",
-        "roles": null,
-        "name": "Robert C. Hilliard"
-      }
-    },
-    {
-      "href": "https://api.oyez.org/case_advocate/case_advocate/22192",
-      "advocate_description": "on behalf of respondent",
-      "advocate": {
-        "href": "https://api.oyez.org/people/randolph_j_ortega",
-        "ID": 62813,
-        "last_name": "Ortega",
-        "thumbnail": null,
-        "length_of_service": 0,
-        "view_count": 0,
-        "identifier": "randolph_j_ortega",
-        "roles": null,
-        "name": "Randolph J. Ortega"
-      }
-    },
-    {
-      "href": "https://api.oyez.org/case_advocate/case_advocate/22193",
-      "advocate_description": "Deputy Solicitor General, Department of Justice, on behalf of federal respondents",
-      "advocate": {
-        "href": "https://api.oyez.org/people/edwin_s_kneedler",
-        "ID": 22617,
-        "last_name": "Kneedler",
-        "thumbnail": null,
-        "length_of_service": 0,
-        "view_count": 0,
-        "identifier": "edwin_s_kneedler",
-        "roles": null,
-        "name": "Edwin S. Kneedler"
-      }
-    }
-  ],
-  "description": "A case in which the Court will decide what analysis governs the extraterritorial application of the Fourth Amendment's prohibition on unjustified deadly force as applied to a cross-border shooting of an unarmed Mexican citizen in an enclosed area controlled by the United States and whether the officer who committed the shooting is entitled to qualified immunity or liable for damages.",
-  "first_party_label": "Petitioner",
-  "related_cases": null,
-  "conclusion": null,
-  "facts_of_the_case": "<p dir=\"ltr\">On June 7, 2010, Sergio Adrian Hernandez Guereca, a fifteen-year old Mexican national, was playing with friends on the cement culvert of the Rio Grande that separates El Paso, Texas from Juarez, Mexico. Hernandez and his friends took turns running up the incline of the culvert to touch the barbed-wire fence on the U.S. side of it and then running back down the incline to the Mexican side. Jesus Mesa, Jr., a U.S. Border Patrol Agent, arrived on the scene and detained one of Hernandez’s friends at the U.S. border, while Hernandez retreated to the the Mexican side of the River and hid behind the pillars of the Paso del Norte bridge. Mesa, still standing on the U.S. side of the border, fired at least two shots at Hernandez, one of which struck him in the head and killed him. </p>\n<p> \n</p><p>Six months after Hernandez’s death, his parents sued Mesa in federal district court in Texas and alleged that Mesa violated the Fourth and Fifth Amendments of the U.S. Constitution through the use of deadly force and the failure to use of reasonable force when making arrests. Mesa moved to dismiss and argued that Hernandez lacked constitutional protection because he was an alien without voluntary attachments to the United States who was standing in Mexico when he was killed. Applying a formalist test, the district court concluded that the Constitution’s deadly-force protections stop at the border for non-citizens like Hernandez. The U.S. Court of Appeals for the Fifth Circuit affirmed in part and reversed in part and held that the Fifth Amendment protections against deadly force applied but not the Fourth Amendment protections. The appellate court also held that Mesa was not entitled to qualified immunity. Rehearing the case en banc, the appellate declined to answer the Fifth Amendment question, but held that Mesa was entitled to qualified immunity and that Hernandez could not assert a claim under the Fourth Amendment because he was a Mexican citizen without a significant voluntary connection to the United States who was on Mexican soil when he was shot and killed. </p>\n",
+  "second_party": "Jesus Mesa, Jr.",
   "timeline": [
     {
-      "href": "https://api.oyez.org/case_timeline/case_timeline/53901",
+      "event": "Granted",
       "dates": [
         1476162000
       ],
-      "event": "Granted"
+      "href": "https://api.oyez.org/case_timeline/case_timeline/53901"
     },
     {
-      "href": "https://api.oyez.org/case_timeline/case_timeline/53971",
+      "event": "Argued",
       "dates": [
         1487656800
       ],
-      "event": "Argued"
+      "href": "https://api.oyez.org/case_timeline/case_timeline/53971"
+    },
+    {
+      "event": "Decided",
+      "dates": [
+        1498453200
+      ],
+      "href": "https://api.oyez.org/case_timeline/case_timeline/54077"
     }
   ],
-  "opinion_announcement": null,
+  "lower_court": {
+    "ID": 10,
+    "name": "United States Court of Appeals for the Fifth Circuit",
+    "href": "https://api.oyez.org/taxonomy/term/10"
+  },
+  "facts_of_the_case": "<p>On June 7, 2010, Sergio Adrian Hernandez Guereca, a fifteen-year-old Mexican national, was playing with friends on the cement culvert of the Rio Grande that separates El Paso, Texas from Juarez, Mexico. Hernandez and his friends took turns running up the incline of the culvert to touch the barbed-wire fence on the U.S. side of it and then running back down the incline to the Mexican side. Jesus Mesa, Jr., a U.S. Border Patrol Agent, arrived on the scene and detained one of Hernandez\u2019s friends at the U.S. border, while Hernandez retreated to the Mexican side of the River and hid behind the pillars of the Paso del Norte bridge. Mesa, still standing on the U.S. side of the border, fired at least two shots at Hernandez, one of which struck him in the head and killed him.</p>\n<p>Six months after Hernandez\u2019s death, his parents sued Mesa in federal district court in Texas and alleged that Mesa violated the Fourth and Fifth Amendments of the U.S. Constitution through the use of deadly force and the failure to use of reasonable force when making arrests. Mesa moved to dismiss and argued that Hernandez lacked constitutional protection because he was an alien without voluntary attachments to the United States who was standing in Mexico when he was killed. Applying a formalist test, the district court concluded that the Constitution\u2019s deadly-force protections stop at the border for non-citizens like Hernandez. The U.S. Court of Appeals for the Fifth Circuit affirmed in part and reversed in part and held that the Fifth Amendment protections against deadly force applied but not the Fourth Amendment protections. The appellate court also held that Mesa was not entitled to qualified immunity. Rehearing the case en banc, the appellate declined to answer the Fifth Amendment question, but held that Mesa was entitled to qualified immunity and that Hernandez could not assert a claim under the Fourth Amendment because he was a Mexican citizen without a significant voluntary connection to the United States who was on Mexican soil when he was shot and killed.</p>\n",
+  "question": "<ol><li>Does a formalist or functionalist analysis govern the extraterritorial application of the Fourth Amendment's prohibition on unjustified deadly force, as applied to a cross-border shooting of an unarmed Mexican citizen in an enclosed area controlled by the United States?</li>\n<li>May qualified immunity be granted or denied based on facts - such as the victim's legal status - unknown to the officer at the time of the incident?</li>\n<li>Can the claim in this case be properly asserted under <em>Bivens v. Six Unknown Fed. Narcotics Agents</em>, which governs when federal agents may be liable for damages for violating an individual\u2019s constitutional right?</li>\n</ol>",
+  "conclusion": "<p>Qualified immunity may not be granted based on facts that were unknown to the officer at the time of the incident, and a court should consider whether an implied right of action is appropriate under <em>Bivens v. Six Unknown Federal Narcotics Agents</em> before addressing sensitive Fourth Amendment questions. In a per curiam opinion, the Court held that the lower appellate court erred in addressing the Fourth Amendment question in this case before considering whether there was an implied right of action under the Bivens precedent. Although this approach is appropriate in many cases, in this case the resolution of the Fourth Amendment question has such potentially far-reaching consequences that it may not be appropriate for the judicial branch to answer. Recent precedent established that a <em>Bivens</em> remedy is not available when there are \u201cspecial factors counseling hesitation\u201d from the courts, which might apply in this case. The Court also held that, because qualified immunity analysis was based on whether a reasonable officer would know that his actions were unlawful, the only relevant facts were what the officer knew at the time of the incident.</p>\n<p>In his dissent, Justice Clarence Thomas wrote that a remedy under the Bivens precedent should only be available in cases that are meaningfully similar to <em>Bivens</em>. Because this case was not, a <em>Bivens</em> remedy should not be available. Justice Stephen G. Breyer wrote a separate dissent in which he argued that precedent had established that the extraterritorial reach of the Constitution was determined by functional concerns, not formal ones. In this case, because the officer was a U.S. official who did not know whether he was shooting at an American citizen or whether the bullet would land in U.S. or Mexican territory, the constitutional protections of the Fourth Amendment should apply. Not applying the Fourth Amendment to the facts of this case based solely on the location of the injury relative to the border line would create an anomalous precedent that would be difficult to apply to other border cases. Justice Ruth Bader Ginsburg joined in the dissent.</p>\n<p>Justice Neil Gorsuch did not participate in the discussion or decision of this case.</p>\n",
+  "advocates": [
+    {
+      "advocate": {
+        "ID": 62812,
+        "name": "Robert C. Hilliard",
+        "href": "https://api.oyez.org/people/robert_c_hilliard",
+        "view_count": 0,
+        "last_name": "Hilliard",
+        "roles": null,
+        "thumbnail": null,
+        "length_of_service": 0,
+        "identifier": "robert_c_hilliard"
+      },
+      "advocate_description": "on behalf of petitioners",
+      "href": "https://api.oyez.org/case_advocate/case_advocate/22191"
+    },
+    {
+      "advocate": {
+        "ID": 62813,
+        "name": "Randolph J. Ortega",
+        "href": "https://api.oyez.org/people/randolph_j_ortega",
+        "view_count": 0,
+        "last_name": "Ortega",
+        "roles": null,
+        "thumbnail": null,
+        "length_of_service": 0,
+        "identifier": "randolph_j_ortega"
+      },
+      "advocate_description": "on behalf of respondent",
+      "href": "https://api.oyez.org/case_advocate/case_advocate/22192"
+    },
+    {
+      "advocate": {
+        "ID": 22617,
+        "name": "Edwin S. Kneedler",
+        "href": "https://api.oyez.org/people/edwin_s_kneedler",
+        "view_count": 0,
+        "last_name": "Kneedler",
+        "roles": null,
+        "thumbnail": null,
+        "length_of_service": 0,
+        "identifier": "edwin_s_kneedler"
+      },
+      "advocate_description": "Deputy Solicitor General, Department of Justice, on behalf of federal respondents",
+      "href": "https://api.oyez.org/case_advocate/case_advocate/22193"
+    }
+  ],
+  "oral_argument_audio": [
+    {
+      "id": 24249,
+      "title": "Oral Argument - February 21, 2017",
+      "public_note": null,
+      "unavailable": false,
+      "display_title": null,
+      "href": "https://api.oyez.org/case_media/oral_argument_audio/24249"
+    }
+  ],
+  "citation": {
+    "volume": "582",
+    "page": null,
+    "year": "2017",
+    "href": "https://api.oyez.org/case_citation/case_citation/27469"
+  },
+  "decisions": [
+    {
+      "description": "Qualified immunity may not be granted based on facts that were unknown to the officer at the time of the incident, and a court should consider whether an implied right of action is appropriate under Bivens v. Six Unknown Federal Narcotics Agents before addressing sensitive Fourth Amendment questions.",
+      "votes": [
+        {
+          "member": {
+            "ID": 15100,
+            "name": "Clarence Thomas",
+            "href": "https://api.oyez.org/people/clarence_thomas",
+            "view_count": 0,
+            "last_name": "Thomas",
+            "roles": [
+              {
+                "id": 2744,
+                "type": "scotus_justice",
+                "date_start": 688194000,
+                "date_end": 0,
+                "appointing_president": "George H. W. Bush",
+                "role_title": "Associate Justice of the Supreme Court of the United States",
+                "institution_name": "Supreme Court of the United States",
+                "href": "https://api.oyez.org/preson_role/scotus_justice/2744"
+              }
+            ],
+            "thumbnail": {
+              "id": 32680,
+              "mime": "image/png",
+              "size": 49064,
+              "href": "https://api.oyez.org/sites/default/files/images/people/clarence_thomas/clarence_thomas.thumb.png"
+            },
+            "length_of_service": 12518,
+            "identifier": "clarence_thomas"
+          },
+          "vote": "none",
+          "opinion_type": "dissent",
+          "joining": null,
+          "seniority": 3,
+          "ideology": 3.199,
+          "href": "https://api.oyez.org/decision_vote/decision_vote/209354"
+        },
+        {
+          "member": {
+            "ID": 15139,
+            "name": "Stephen G. Breyer",
+            "href": "https://api.oyez.org/people/stephen_g_breyer",
+            "view_count": 0,
+            "last_name": "Breyer",
+            "roles": [
+              {
+                "id": 2785,
+                "type": "scotus_justice",
+                "date_start": 775890000,
+                "date_end": 1656565200,
+                "appointing_president": "Bill Clinton",
+                "role_title": "Associate Justice of the Supreme Court of the United States",
+                "institution_name": "Supreme Court of the United States",
+                "href": "https://api.oyez.org/preson_role/scotus_justice/2785"
+              }
+            ],
+            "thumbnail": {
+              "id": 32682,
+              "mime": "image/png",
+              "size": 49908,
+              "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
+            },
+            "length_of_service": 10193,
+            "identifier": "stephen_g_breyer"
+          },
+          "vote": "none",
+          "opinion_type": "dissent",
+          "joining": null,
+          "seniority": 5,
+          "ideology": -1.498,
+          "href": "https://api.oyez.org/decision_vote/decision_vote/209355"
+        },
+        {
+          "member": {
+            "ID": 15084,
+            "name": "Ruth Bader Ginsburg",
+            "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
+            "view_count": 0,
+            "last_name": "Ginsburg",
+            "roles": [
+              {
+                "id": 2728,
+                "type": "scotus_justice",
+                "date_start": 744958800,
+                "date_end": 1600405200,
+                "appointing_president": "Bill Clinton",
+                "role_title": "Associate Justice of the Supreme Court of the United States",
+                "institution_name": "Supreme Court of the United States",
+                "href": "https://api.oyez.org/preson_role/scotus_justice/2728"
+              }
+            ],
+            "thumbnail": {
+              "id": 32681,
+              "mime": "image/png",
+              "size": 45030,
+              "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
+            },
+            "length_of_service": 9901,
+            "identifier": "ruth_bader_ginsburg"
+          },
+          "vote": "none",
+          "opinion_type": "none",
+          "joining": [
+            {
+              "ID": 15139,
+              "name": "Stephen G. Breyer",
+              "href": "https://api.oyez.org/people/stephen_g_breyer",
+              "view_count": 0,
+              "last_name": "Breyer",
+              "roles": [
+                {
+                  "id": 2785,
+                  "type": "scotus_justice",
+                  "date_start": 775890000,
+                  "date_end": 1656565200,
+                  "appointing_president": "Bill Clinton",
+                  "role_title": "Associate Justice of the Supreme Court of the United States",
+                  "institution_name": "Supreme Court of the United States",
+                  "href": "https://api.oyez.org/preson_role/scotus_justice/2785"
+                }
+              ],
+              "thumbnail": {
+                "id": 32682,
+                "mime": "image/png",
+                "size": 49908,
+                "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
+              },
+              "length_of_service": 10193,
+              "identifier": "stephen_g_breyer"
+            }
+          ],
+          "seniority": 4,
+          "ideology": -2.717,
+          "href": "https://api.oyez.org/decision_vote/decision_vote/209356"
+        }
+      ],
+      "majority_vote": 0,
+      "minority_vote": 0,
+      "winning_party": "Mesa",
+      "decision_type": "per curiam",
+      "href": "https://api.oyez.org/case_decision/case_decision/16836"
+    }
+  ],
+  "first_party_label": "Petitioner",
   "second_party_label": "Respondent",
   "heard_by": [
     {
-      "href": "https://api.oyez.org/courts/roberts7",
       "ID": 62665,
+      "name": "Roberts Court (2016-2017)",
+      "href": "https://api.oyez.org/courts/roberts7",
+      "view_count": 0,
       "members": [
         {
-          "href": "https://api.oyez.org/people/john_g_roberts_jr",
           "ID": 15086,
+          "name": "John G. Roberts, Jr.",
+          "href": "https://api.oyez.org/people/john_g_roberts_jr",
+          "view_count": 0,
           "last_name": "Roberts",
-          "thumbnail": {
-            "size": 52305,
-            "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png",
-            "id": 32683,
-            "mime": "image/png"
-          },
-          "length_of_service": 3842,
-          "view_count": 110,
-          "identifier": "john_g_roberts_jr",
           "roles": [
             {
-              "appointing_president": "George W. Bush",
-              "href": "https://api.oyez.org/preson_role/scotus_justice/2730",
-              "role_title": "Chief Justice of the United States",
-              "type": "scotus_justice",
-              "date_end": 0,
               "id": 2730,
+              "type": "scotus_justice",
               "date_start": 1127970000,
-              "institution_name": "Supreme Court of the United States"
-            }
-          ],
-          "name": "John G. Roberts, Jr."
-        },
-        {
-          "href": "https://api.oyez.org/people/anthony_m_kennedy",
-          "ID": 15113,
-          "last_name": "Kennedy",
-          "thumbnail": {
-            "size": 47100,
-            "href": "https://api.oyez.org/sites/default/files/images/people/anthony_m_kennedy/anthony_m_kennedy.thumb.png",
-            "id": 32679,
-            "mime": "image/png"
-          },
-          "length_of_service": 10275,
-          "view_count": 158,
-          "identifier": "anthony_m_kennedy",
-          "roles": [
-            {
-              "appointing_president": "Ronald Reagan",
-              "href": "https://api.oyez.org/preson_role/scotus_justice/2757",
-              "role_title": "Associate Justice of the Supreme Court of the United States",
-              "type": "scotus_justice",
               "date_end": 0,
-              "id": 2757,
-              "date_start": 572162400,
-              "institution_name": "Supreme Court of the United States"
-            }
-          ],
-          "name": "Anthony M. Kennedy"
-        },
-        {
-          "href": "https://api.oyez.org/people/clarence_thomas",
-          "ID": 15100,
-          "last_name": "Thomas",
-          "thumbnail": {
-            "size": 49064,
-            "href": "https://api.oyez.org/sites/default/files/images/people/clarence_thomas/clarence_thomas.thumb.png",
-            "id": 32680,
-            "mime": "image/png"
-          },
-          "length_of_service": 9347,
-          "view_count": 197,
-          "identifier": "clarence_thomas",
-          "roles": [
-            {
-              "appointing_president": "George H. W. Bush",
-              "href": "https://api.oyez.org/preson_role/scotus_justice/2744",
-              "role_title": "Associate Justice of the Supreme Court of the United States",
-              "type": "scotus_justice",
-              "date_end": 0,
-              "id": 2744,
-              "date_start": 688194000,
-              "institution_name": "Supreme Court of the United States"
-            }
-          ],
-          "name": "Clarence Thomas"
-        },
-        {
-          "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
-          "ID": 15084,
-          "last_name": "Ginsburg",
-          "thumbnail": {
-            "size": 45030,
-            "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png",
-            "id": 32681,
-            "mime": "image/png"
-          },
-          "length_of_service": 8275,
-          "view_count": 158,
-          "identifier": "ruth_bader_ginsburg",
-          "roles": [
-            {
-              "appointing_president": "Bill Clinton",
-              "href": "https://api.oyez.org/preson_role/scotus_justice/2728",
-              "role_title": "Associate Justice of the Supreme Court of the United States",
-              "type": "scotus_justice",
-              "date_end": 0,
-              "id": 2728,
-              "date_start": 744958800,
-              "institution_name": "Supreme Court of the United States"
-            }
-          ],
-          "name": "Ruth Bader Ginsburg"
-        },
-        {
-          "href": "https://api.oyez.org/people/stephen_g_breyer",
-          "ID": 15139,
-          "last_name": "Breyer",
-          "thumbnail": {
-            "size": 49908,
-            "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png",
-            "id": 32682,
-            "mime": "image/png"
-          },
-          "length_of_service": 7917,
-          "view_count": 117,
-          "identifier": "stephen_g_breyer",
-          "roles": [
-            {
-              "appointing_president": "Bill Clinton",
-              "href": "https://api.oyez.org/preson_role/scotus_justice/2785",
-              "role_title": "Associate Justice of the Supreme Court of the United States",
-              "type": "scotus_justice",
-              "date_end": 0,
-              "id": 2785,
-              "date_start": 775890000,
-              "institution_name": "Supreme Court of the United States"
-            }
-          ],
-          "name": "Stephen G. Breyer"
-        },
-        {
-          "href": "https://api.oyez.org/people/samuel_a_alito_jr",
-          "ID": 15068,
-          "last_name": "Alito",
-          "thumbnail": {
-            "size": 44799,
-            "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png",
-            "id": 32684,
-            "mime": "image/png"
-          },
-          "length_of_service": 3718,
-          "view_count": 96,
-          "identifier": "samuel_a_alito_jr",
-          "roles": [
-            {
               "appointing_president": "George W. Bush",
-              "href": "https://api.oyez.org/preson_role/scotus_justice/2712",
-              "role_title": "Associate Justice of the Supreme Court of the United States",
+              "role_title": "Chief Justice of the United States",
+              "institution_name": "Supreme Court of the United States",
+              "href": "https://api.oyez.org/preson_role/scotus_justice/2730"
+            }
+          ],
+          "thumbnail": {
+            "id": 32683,
+            "mime": "image/png",
+            "size": 52305,
+            "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
+          },
+          "length_of_service": 7428,
+          "identifier": "john_g_roberts_jr"
+        },
+        {
+          "ID": 15113,
+          "name": "Anthony M. Kennedy",
+          "href": "https://api.oyez.org/people/anthony_m_kennedy",
+          "view_count": 0,
+          "last_name": "Kennedy",
+          "roles": [
+            {
+              "id": 2757,
               "type": "scotus_justice",
+              "date_start": 572162400,
+              "date_end": 1533013200,
+              "appointing_president": "Ronald Reagan",
+              "role_title": "Associate Justice of the Supreme Court of the United States",
+              "institution_name": "Supreme Court of the United States",
+              "href": "https://api.oyez.org/preson_role/scotus_justice/2757"
+            }
+          ],
+          "thumbnail": {
+            "id": 32679,
+            "mime": "image/png",
+            "size": 47100,
+            "href": "https://api.oyez.org/sites/default/files/images/people/anthony_m_kennedy/anthony_m_kennedy.thumb.png"
+          },
+          "length_of_service": 11121,
+          "identifier": "anthony_m_kennedy"
+        },
+        {
+          "ID": 15100,
+          "name": "Clarence Thomas",
+          "href": "https://api.oyez.org/people/clarence_thomas",
+          "view_count": 0,
+          "last_name": "Thomas",
+          "roles": [
+            {
+              "id": 2744,
+              "type": "scotus_justice",
+              "date_start": 688194000,
               "date_end": 0,
+              "appointing_president": "George H. W. Bush",
+              "role_title": "Associate Justice of the Supreme Court of the United States",
+              "institution_name": "Supreme Court of the United States",
+              "href": "https://api.oyez.org/preson_role/scotus_justice/2744"
+            }
+          ],
+          "thumbnail": {
+            "id": 32680,
+            "mime": "image/png",
+            "size": 49064,
+            "href": "https://api.oyez.org/sites/default/files/images/people/clarence_thomas/clarence_thomas.thumb.png"
+          },
+          "length_of_service": 12518,
+          "identifier": "clarence_thomas"
+        },
+        {
+          "ID": 15084,
+          "name": "Ruth Bader Ginsburg",
+          "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
+          "view_count": 0,
+          "last_name": "Ginsburg",
+          "roles": [
+            {
+              "id": 2728,
+              "type": "scotus_justice",
+              "date_start": 744958800,
+              "date_end": 1600405200,
+              "appointing_president": "Bill Clinton",
+              "role_title": "Associate Justice of the Supreme Court of the United States",
+              "institution_name": "Supreme Court of the United States",
+              "href": "https://api.oyez.org/preson_role/scotus_justice/2728"
+            }
+          ],
+          "thumbnail": {
+            "id": 32681,
+            "mime": "image/png",
+            "size": 45030,
+            "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
+          },
+          "length_of_service": 9901,
+          "identifier": "ruth_bader_ginsburg"
+        },
+        {
+          "ID": 15139,
+          "name": "Stephen G. Breyer",
+          "href": "https://api.oyez.org/people/stephen_g_breyer",
+          "view_count": 0,
+          "last_name": "Breyer",
+          "roles": [
+            {
+              "id": 2785,
+              "type": "scotus_justice",
+              "date_start": 775890000,
+              "date_end": 1656565200,
+              "appointing_president": "Bill Clinton",
+              "role_title": "Associate Justice of the Supreme Court of the United States",
+              "institution_name": "Supreme Court of the United States",
+              "href": "https://api.oyez.org/preson_role/scotus_justice/2785"
+            }
+          ],
+          "thumbnail": {
+            "id": 32682,
+            "mime": "image/png",
+            "size": 49908,
+            "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
+          },
+          "length_of_service": 10193,
+          "identifier": "stephen_g_breyer"
+        },
+        {
+          "ID": 15068,
+          "name": "Samuel A. Alito, Jr.",
+          "href": "https://api.oyez.org/people/samuel_a_alito_jr",
+          "view_count": 0,
+          "last_name": "Alito",
+          "roles": [
+            {
               "id": 2712,
+              "type": "scotus_justice",
               "date_start": 1138687200,
-              "institution_name": "Supreme Court of the United States"
+              "date_end": 0,
+              "appointing_president": "George W. Bush",
+              "role_title": "Associate Justice of the Supreme Court of the United States",
+              "institution_name": "Supreme Court of the United States",
+              "href": "https://api.oyez.org/preson_role/scotus_justice/2712"
             }
           ],
-          "name": "Samuel A. Alito, Jr."
+          "thumbnail": {
+            "id": 32684,
+            "mime": "image/png",
+            "size": 44799,
+            "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
+          },
+          "length_of_service": 7304,
+          "identifier": "samuel_a_alito_jr"
         },
         {
-          "href": "https://api.oyez.org/people/sonia_sotomayor",
           "ID": 15131,
+          "name": "Sonia Sotomayor",
+          "href": "https://api.oyez.org/people/sonia_sotomayor",
+          "view_count": 0,
           "last_name": "Sotomayor",
-          "thumbnail": {
-            "size": 50379,
-            "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png",
-            "id": 32685,
-            "mime": "image/png"
-          },
-          "length_of_service": 2433,
-          "view_count": 124,
-          "identifier": "sonia_sotomayor",
           "roles": [
             {
-              "appointing_president": null,
-              "href": "https://api.oyez.org/preson_role/scotus_justice/2776",
-              "role_title": "Associate Justice of the Supreme Court of the United States",
-              "type": "scotus_justice",
-              "date_end": 0,
               "id": 2776,
+              "type": "scotus_justice",
               "date_start": 1249707600,
-              "institution_name": "Supreme Court of the United States"
+              "date_end": 0,
+              "appointing_president": "Barack Obama",
+              "role_title": "Associate Justice of the Supreme Court of the United States",
+              "institution_name": "Supreme Court of the United States",
+              "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
             }
           ],
-          "name": "Sonia Sotomayor"
+          "thumbnail": {
+            "id": 32685,
+            "mime": "image/png",
+            "size": 50379,
+            "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
+          },
+          "length_of_service": 6019,
+          "identifier": "sonia_sotomayor"
         },
         {
-          "href": "https://api.oyez.org/people/elena_kagan",
           "ID": 15094,
+          "name": "Elena Kagan",
+          "href": "https://api.oyez.org/people/elena_kagan",
+          "view_count": 0,
           "last_name": "Kagan",
-          "thumbnail": {
-            "size": 44456,
-            "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png",
-            "id": 32690,
-            "mime": "image/png"
-          },
-          "length_of_service": 2347,
-          "view_count": 126,
-          "identifier": "elena_kagan",
           "roles": [
             {
-              "appointing_president": "Barack Obama",
-              "href": "https://api.oyez.org/preson_role/scotus_justice/2738",
-              "role_title": "Associate Justice of the Supreme Court of the United States",
-              "type": "scotus_justice",
-              "date_end": 0,
               "id": 2738,
+              "type": "scotus_justice",
               "date_start": 1281157200,
-              "institution_name": "Supreme Court of the United States"
+              "date_end": 0,
+              "appointing_president": "Barack Obama",
+              "role_title": "Associate Justice of the Supreme Court of the United States",
+              "institution_name": "Supreme Court of the United States",
+              "href": "https://api.oyez.org/preson_role/scotus_justice/2738"
             }
           ],
-          "name": "Elena Kagan"
+          "thumbnail": {
+            "id": 32690,
+            "mime": "image/png",
+            "size": 44456,
+            "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
+          },
+          "length_of_service": 5655,
+          "identifier": "elena_kagan"
         }
       ],
       "court_start": 1455343200,
-      "view_count": 0,
-      "identifier": "roberts7",
       "images": [
         {
-          "size": 2177911,
-          "href": "https://api.oyez.org/sites/default/files/images/courts/roberts7.jpg",
           "id": 79051,
-          "mime": "image/jpeg"
+          "mime": "image/jpeg",
+          "size": 2177911,
+          "href": "https://api.oyez.org/sites/default/files/images/courts/roberts7.jpg"
         }
       ],
-      "name": "Roberts Court (2016-2017)"
+      "identifier": "roberts7"
     }
   ],
-  "manner_of_jurisdiction": "Writ of <i>certiorari</i>",
-  "view_count": 2353,
-  "lower_court": {
-    "href": "https://api.oyez.org/taxonomy/term/10",
-    "ID": 10,
-    "name": "United States Court of Appeals for the Fifth Circuit"
+  "decided_by": {
+    "ID": 62838,
+    "name": "Roberts Court (2017-2018)",
+    "href": "https://api.oyez.org/courts/roberts8",
+    "view_count": 0,
+    "members": [
+      {
+        "ID": 15086,
+        "name": "John G. Roberts, Jr.",
+        "href": "https://api.oyez.org/people/john_g_roberts_jr",
+        "view_count": 0,
+        "last_name": "Roberts",
+        "roles": [
+          {
+            "id": 2730,
+            "type": "scotus_justice",
+            "date_start": 1127970000,
+            "date_end": 0,
+            "appointing_president": "George W. Bush",
+            "role_title": "Chief Justice of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2730"
+          }
+        ],
+        "thumbnail": {
+          "id": 32683,
+          "mime": "image/png",
+          "size": 52305,
+          "href": "https://api.oyez.org/sites/default/files/images/people/john_g_roberts_jr/john_g_roberts_jr.thumb.png"
+        },
+        "length_of_service": 7428,
+        "identifier": "john_g_roberts_jr"
+      },
+      {
+        "ID": 15113,
+        "name": "Anthony M. Kennedy",
+        "href": "https://api.oyez.org/people/anthony_m_kennedy",
+        "view_count": 0,
+        "last_name": "Kennedy",
+        "roles": [
+          {
+            "id": 2757,
+            "type": "scotus_justice",
+            "date_start": 572162400,
+            "date_end": 1533013200,
+            "appointing_president": "Ronald Reagan",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2757"
+          }
+        ],
+        "thumbnail": {
+          "id": 32679,
+          "mime": "image/png",
+          "size": 47100,
+          "href": "https://api.oyez.org/sites/default/files/images/people/anthony_m_kennedy/anthony_m_kennedy.thumb.png"
+        },
+        "length_of_service": 11121,
+        "identifier": "anthony_m_kennedy"
+      },
+      {
+        "ID": 15100,
+        "name": "Clarence Thomas",
+        "href": "https://api.oyez.org/people/clarence_thomas",
+        "view_count": 0,
+        "last_name": "Thomas",
+        "roles": [
+          {
+            "id": 2744,
+            "type": "scotus_justice",
+            "date_start": 688194000,
+            "date_end": 0,
+            "appointing_president": "George H. W. Bush",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2744"
+          }
+        ],
+        "thumbnail": {
+          "id": 32680,
+          "mime": "image/png",
+          "size": 49064,
+          "href": "https://api.oyez.org/sites/default/files/images/people/clarence_thomas/clarence_thomas.thumb.png"
+        },
+        "length_of_service": 12518,
+        "identifier": "clarence_thomas"
+      },
+      {
+        "ID": 15084,
+        "name": "Ruth Bader Ginsburg",
+        "href": "https://api.oyez.org/people/ruth_bader_ginsburg",
+        "view_count": 0,
+        "last_name": "Ginsburg",
+        "roles": [
+          {
+            "id": 2728,
+            "type": "scotus_justice",
+            "date_start": 744958800,
+            "date_end": 1600405200,
+            "appointing_president": "Bill Clinton",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2728"
+          }
+        ],
+        "thumbnail": {
+          "id": 32681,
+          "mime": "image/png",
+          "size": 45030,
+          "href": "https://api.oyez.org/sites/default/files/images/people/ruth_bader_ginsburg/ruth_bader_ginsburg.thumb.png"
+        },
+        "length_of_service": 9901,
+        "identifier": "ruth_bader_ginsburg"
+      },
+      {
+        "ID": 15139,
+        "name": "Stephen G. Breyer",
+        "href": "https://api.oyez.org/people/stephen_g_breyer",
+        "view_count": 0,
+        "last_name": "Breyer",
+        "roles": [
+          {
+            "id": 2785,
+            "type": "scotus_justice",
+            "date_start": 775890000,
+            "date_end": 1656565200,
+            "appointing_president": "Bill Clinton",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2785"
+          }
+        ],
+        "thumbnail": {
+          "id": 32682,
+          "mime": "image/png",
+          "size": 49908,
+          "href": "https://api.oyez.org/sites/default/files/images/people/stephen_g_breyer/stephen_g_breyer.thumb.png"
+        },
+        "length_of_service": 10193,
+        "identifier": "stephen_g_breyer"
+      },
+      {
+        "ID": 15068,
+        "name": "Samuel A. Alito, Jr.",
+        "href": "https://api.oyez.org/people/samuel_a_alito_jr",
+        "view_count": 0,
+        "last_name": "Alito",
+        "roles": [
+          {
+            "id": 2712,
+            "type": "scotus_justice",
+            "date_start": 1138687200,
+            "date_end": 0,
+            "appointing_president": "George W. Bush",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2712"
+          }
+        ],
+        "thumbnail": {
+          "id": 32684,
+          "mime": "image/png",
+          "size": 44799,
+          "href": "https://api.oyez.org/sites/default/files/images/people/samuel_alito_jr/samuel_alito_jr.thumb.png"
+        },
+        "length_of_service": 7304,
+        "identifier": "samuel_a_alito_jr"
+      },
+      {
+        "ID": 15131,
+        "name": "Sonia Sotomayor",
+        "href": "https://api.oyez.org/people/sonia_sotomayor",
+        "view_count": 0,
+        "last_name": "Sotomayor",
+        "roles": [
+          {
+            "id": 2776,
+            "type": "scotus_justice",
+            "date_start": 1249707600,
+            "date_end": 0,
+            "appointing_president": "Barack Obama",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2776"
+          }
+        ],
+        "thumbnail": {
+          "id": 32685,
+          "mime": "image/png",
+          "size": 50379,
+          "href": "https://api.oyez.org/sites/default/files/images/people/sonia_sotomayor/sonia_sotomayor.thumb.png"
+        },
+        "length_of_service": 6019,
+        "identifier": "sonia_sotomayor"
+      },
+      {
+        "ID": 15094,
+        "name": "Elena Kagan",
+        "href": "https://api.oyez.org/people/elena_kagan",
+        "view_count": 0,
+        "last_name": "Kagan",
+        "roles": [
+          {
+            "id": 2738,
+            "type": "scotus_justice",
+            "date_start": 1281157200,
+            "date_end": 0,
+            "appointing_president": "Barack Obama",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/2738"
+          }
+        ],
+        "thumbnail": {
+          "id": 32690,
+          "mime": "image/png",
+          "size": 44456,
+          "href": "https://api.oyez.org/sites/default/files/images/people/elena_kagan/elena_kagan.thumb.png"
+        },
+        "length_of_service": 5655,
+        "identifier": "elena_kagan"
+      },
+      {
+        "ID": 62836,
+        "name": "Neil Gorsuch",
+        "href": "https://api.oyez.org/people/neil_gorsuch",
+        "view_count": 0,
+        "last_name": "Gorsuch",
+        "roles": [
+          {
+            "id": 3506,
+            "type": "scotus_justice",
+            "date_start": 1491541200,
+            "date_end": 0,
+            "appointing_president": "Donald J. Trump",
+            "role_title": "Associate Justice of the Supreme Court of the United States",
+            "institution_name": "Supreme Court of the United States",
+            "href": "https://api.oyez.org/preson_role/scotus_justice/3506"
+          }
+        ],
+        "thumbnail": {
+          "id": 79753,
+          "mime": "image/png",
+          "size": 121461,
+          "href": "https://api.oyez.org/sites/default/files/filefield_paths/neil_gorsuch.thumb__0.png"
+        },
+        "length_of_service": 3220,
+        "identifier": "neil_gorsuch"
+      }
+    ],
+    "court_start": 1491800400,
+    "images": [
+      {
+        "id": 79757,
+        "mime": "image/jpeg",
+        "size": 333783,
+        "href": "https://api.oyez.org/sites/default/files/filefield_paths/GroupPhoto.jpg"
+      }
+    ],
+    "identifier": "roberts8"
   },
-  "justia_url": null,
-  "docket_number": "15-118",
-  "ID": 62767,
-  "written_opinion": null,
-  "question": "<p> </p>\n<ol><li dir=\"ltr\">\n<p dir=\"ltr\">Does a formalist or functionalist analysis govern the extraterritorial application of the Fourth Amendment's prohibition on unjustified deadly force, as applied to a cross-border shooting of an unarmed Mexican citizen in an enclosed area controlled by the United States?</p>\n</li>\n<li dir=\"ltr\">\n<p dir=\"ltr\">May qualified immunity be granted or denied based on facts - such as the victim's legal status - unknown to the officer at the time of the incident?</p>\n</li>\n<li dir=\"ltr\"> Can the claim in this case be properly asserted under Bivens v. Six Unknown Fed. Narcotics Agents, which governs when federal agents may be liable for damages for violating an individual’s constitutional right?</li>\n</ol>",
-  "citation": {
-    "page": null,
-    "volume": null,
-    "year": null,
-    "href": "https://api.oyez.org/case_citation/case_citation/27469"
-  },
-  "oral_argument_audio": [
-    {
-      "public_note": null,
-      "href": "https://api.oyez.org/case_media/oral_argument_audio/24249",
-      "unavailable": false,
-      "title": "Oral Argument - February 21, 2017",
-      "id": 24249
-    }
-  ],
-  "decided_by": null,
+  "term": "2016",
   "location": {
-    "city": null,
-    "province": null,
-    "province_name": null,
-    "postal_code": null,
-    "street": null,
     "latitude": 31.763192,
     "longitude": -106.448838,
-    "name": "Near the U.S.-Mexico border in Juarez, Mexico"
+    "name": "Near the U.S.-Mexico border in Juarez, Mexico",
+    "street": null,
+    "city": null,
+    "province": null,
+    "postal_code": null,
+    "province_name": null
   },
-  "name": "Hernandez v. Mesa",
-  "term": "2016",
-  "additional_docket_numbers": null
+  "opinion_announcement": [
+    {
+      "id": 24341,
+      "title": "Opinion Announcement - June 26, 2017",
+      "unavailable": false,
+      "href": "https://api.oyez.org/case_media/opinion_announcement_audio/24341"
+    }
+  ],
+  "description": "A case in which the Court determined that qualified immunity may not be granted based on facts that were unknown to the officer at the time of the incident, and that a court should consider whether an implied right of action is appropriate under Bivens v. Six Unknown Federal Narcotics Agents before addressing sensitive Fourth Amendment questions.",
+  "written_opinion": [
+    {
+      "id": 16340,
+      "title": "Dissenting opinion",
+      "author": null,
+      "type": {
+        "value": "dissenting",
+        "label": "Dissenting opinion"
+      },
+      "justia_opinion_id": 3752803,
+      "justia_opinion_url": "https://supreme.justia.com/cases/federal/us/582/15-118/",
+      "judge_full_name": "Stephen G. Breyer",
+      "judge_last_name": "Breyer",
+      "title_overwrite": null,
+      "href": "https://api.oyez.org/case_document/written_opinion/16340"
+    },
+    {
+      "id": 16341,
+      "title": "Opinion of the Court",
+      "author": null,
+      "type": {
+        "value": "majority",
+        "label": "Opinion of the Court"
+      },
+      "justia_opinion_id": 3752804,
+      "justia_opinion_url": "https://supreme.justia.com/cases/federal/us/582/15-118/",
+      "judge_full_name": null,
+      "judge_last_name": null,
+      "title_overwrite": null,
+      "href": "https://api.oyez.org/case_document/written_opinion/16341"
+    },
+    {
+      "id": 16342,
+      "title": "Dissenting opinion",
+      "author": null,
+      "type": {
+        "value": "dissenting",
+        "label": "Dissenting opinion"
+      },
+      "justia_opinion_id": 3752805,
+      "justia_opinion_url": "https://supreme.justia.com/cases/federal/us/582/15-118/",
+      "judge_full_name": "Clarence Thomas",
+      "judge_last_name": "Thomas",
+      "title_overwrite": null,
+      "href": "https://api.oyez.org/case_document/written_opinion/16342"
+    }
+  ],
+  "related_cases": null,
+  "justia_url": "https://supreme.justia.com/cases/federal/us/582/15-118/",
+  "argument2_url": null
 }
