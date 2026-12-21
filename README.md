@@ -11,7 +11,8 @@ Many thanks to [@azeemba](https://github.com/azeemba) for getting the auto-updat
 
 ## Data structure
 
-Data for each case is in a file named in the following pattern: `{year}.{docket #}.json`.
+Data for each case is in a file named in the following pattern: `{term}.{docket_number}.json`.
+Terms are named for the year they begin in, each October, so a case argued in early 2026 is usually in the 2025 term.
 Transcripts for each hearing associated with that case have the same pattern, but appending `t01`, `t02`, etc.,
 for each individual hearing.
 
@@ -21,10 +22,12 @@ these two transcripts live in `1971.70-18-t01.json` and `1971.70-18-t02.json`.
 At the end of each transcript json file is a `media_file` field, which contains an array of objects holding
 Amazon s3 links to the digitized audio for that hearing in `mp3`, `ogg`, and `m3u8` formats.
 
-Note that `docket #` normally is two numbers joined by `-`. In some cases, the actual docket number has a space
-like `10 ORIG`. In those situations the filename has a `_` in place of the space. Stray spaces at the end of a docket
-number are left out of the filename. Cases before 1955 do not seem 
-to follow this pattern, and in general are less complete than cases after.
+Note that `docket_number` normally is two numbers joined by `-`. Original jurisdiction cases are the exception: their
+filenames look like `10_orig` or, for some newer cases, `156-orig`. Any other space in a docket number becomes a `_` in
+the filename, and stray spaces at the end are left out.
+
+The oldest cases are grouped into ranges of years instead of terms, as in `1789_1850.10us87.json`. Cases before 1955 do
+not always follow the docket number pattern, and in general are less complete than cases after.
 
 ## Where does this come from?
 
