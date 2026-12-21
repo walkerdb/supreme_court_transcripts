@@ -3,7 +3,7 @@
 A dataset containing structured data on court cases presided by the justices of the United States Supreme Court, with transcripts for (nearly) every oral argument they've heard, annotated with audio timestamps and speaker identifications.
 Includes links to digitized original audio from oral proceedings.
 
-The data self-updates every Saturday using a [github action](https://github.com/walkerdb/supreme_court_transcripts/blob/master/.github/workflows/auto-update.yml). 
+The data self-updates every Saturday using a [github action](https://github.com/walkerdb/supreme_court_transcripts/blob/main/.github/workflows/auto-update.yml). 
 If you just want the raw data check out the [releases tab](https://github.com/walkerdb/supreme_court_transcripts/releases), 
 which updates on the same schedule. You'll need ~3.5GB of free disk space to decompress the full archive. 
 
@@ -22,7 +22,8 @@ At the end of each transcript json file is a `media_file` field, which contains 
 Amazon s3 links to the digitized audio for that hearing in `mp3`, `ogg`, and `m3u8` formats.
 
 Note that `docket #` normally is two numbers joined by `-`. In some cases, the actual docket number has a space
-like `10 ORIG`. In those situations the filename has a `_` in place of the space. Cases before 1955 do not seem 
+like `10 ORIG`. In those situations the filename has a `_` in place of the space. Stray spaces at the end of a docket
+number are left out of the filename. Cases before 1955 do not seem 
 to follow this pattern, and in general are less complete than cases after.
 
 ## Where does this come from?
@@ -49,7 +50,8 @@ The format here is generally `api.oyez.org/cases/{term}/{docket_number}`
 The "oral_argument_audio" field in this case-specific response holds links to the audio and transcriptions for each hearing - this data is what is saved in the transcription files in the repo. eg:  
 `https://api.oyez.org/case_media/oral_argument_audio/14026`
 
-The [update.py](./update.py) script uses this API to auto-update this repo.
+The [update.py](./update.py) script uses this API to auto-update this repo. It checks the two most recent years by default;
+to refresh older terms, list them: `python update.py 2019 2020`.
 You can also use it to help you keep your local copies updated.
 
 -----------------------

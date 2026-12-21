@@ -8,11 +8,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
-      - name: Set up Python 3.8
-        uses: actions/setup-python@v5
+        uses: actions/checkout@v7
+      - name: Set up Python
+        uses: actions/setup-python@v7
         with:
-          python-version: 3.8
+          python-version: '3.x' # latest stable, so runner image upgrades don't strand us on a missing version
       - name: Install dependencies
         run: python -m pip install -r requirements.txt
       - name: Create a Release

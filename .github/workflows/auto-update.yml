@@ -5,7 +5,7 @@ on:
     - cron: "5 12 * * 6"
   push:
     branches:
-      - master
+      - main
     paths:
       - '**.py'
       - '**.yml'
@@ -18,21 +18,21 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v5
+    - uses: actions/checkout@v7
       with:
         ref: ${{ github.ref }} # explicit ref so that it can be pushed against by add-and-commit below
-    - name: Set up Python 3.8
-      uses: actions/setup-python@v5
+    - name: Set up Python
+      uses: actions/setup-python@v7
       with:
-        python-version: 3.8
+        python-version: '3.x' # latest stable, so runner image upgrades don't strand us on a missing version
     - name: Install dependencies
       run: python -m pip install -r requirements.txt
     - name: Fetch and update cases
       run: python update.py
     - name: Commit changes 
-      uses: EndBug/add-and-commit@v9.1.4
+      uses: EndBug/add-and-commit@v11
       # Commit only if this is not a PR
-      if: github.ref == 'refs/heads/master'
+      if: github.ref == 'refs/heads/main'
       with: 
         author_name: GitHub Action
         author_email: action@github.com
